@@ -44,6 +44,7 @@ remote.
   - 20 A blade fuse, reverse-polarity ideal diode (LM74700 + 60 V FET) and 26 V TVS on each input
   - A blown-fuse LED beside each fuse
   - Silkscreen key with a write-in voltage box per zone
+  - Current, voltage and power monitor per zone (INA226 on a 2 mΩ shunt, I²C)
 
 - **Memory**:
   - 16 MB QSPI flash (W25Q128JV)
@@ -97,7 +98,7 @@ RP2350B GPIO (3.3 V)
 | 40 | Play button (to GND, internal pull-up) |
 | 41, 43, 45 | Status LED blue, red, green |
 | 42 | IR receiver |
-| 44, 46 | Spare |
+| 44, 46 | Zone monitor I²C (SDA, SCL) |
 | 47 | PSRAM chip select (XIP_CS1) |
 
 Strings are numbered by zone on the silkscreen: zone 1 is S0-S7, zone 2 S8-S15,
@@ -118,10 +119,10 @@ zone 3 S16-S23, zone 4 S24-S31.
 
 | Type | Count | Notes |
 |------|-------|-------|
-| Resistors | 67 | 47 Ω series resistors, regulator feedback, LED resistors |
-| Capacitors | 61 | Decoupling, regulator input and output, ideal-diode charge pumps |
+| Resistors | 86 | 47 Ω series resistors, regulator feedback, LED resistors, zone shunts and sense resistors |
+| Capacitors | 67 | Decoupling, regulator input and output, ideal-diode charge pumps |
 | Fuses | 36 | 32 port PTCs, 4 blade fuse holders |
-| ICs and modules | 14 | MCU, flash, PSRAM, RM2, 4 level shifters, 2 regulators, 4 ideal-diode controllers |
+| ICs and modules | 18 | MCU, flash, PSRAM, RM2, 4 level shifters, 2 regulators, 4 ideal-diode controllers, 4 INA226 zone monitors |
 | MOSFETs | 4 | BSC014N06NS, one per zone input (ideal diode) |
 | Diodes and LEDs | 52 | 32 data-line TVS, zone TVS, OR diodes, IR clamp, USB protection, status and fuse LEDs |
 | Terminal blocks | 36 | 32 LED outputs, 4 zone inputs |

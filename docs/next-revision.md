@@ -191,7 +191,7 @@ rails. This revision raises it to 24V nominal.
   - C22 and C23 (22 µF 25 V X5R 0805) and C24 (10 µF 25 V 0603) would run
     at their rating with little capacitance left. Replace them with
     2 x 10 µF 50 V X7R 1206 (C89632) at the converter and a 47 µF 50 V
-    electrolytic (C72523, 6.3 x 7.7 mm). The electrolytic's ESR damps
+    electrolytic (C970679, 6.3 x 7.7 mm). The electrolytic's ESR damps
     hot-plug ringing on long leads, which an all-ceramic input would make
     worse.
   - PWR_LED3 with R3 = 8.2k draws 2.7 mA at 24 V, and R3 dissipates 59 mW
@@ -230,9 +230,12 @@ rails. This revision raises it to 24V nominal.
   a fault. Ripple is 0.88 to 0.91 A p-p at 24 to 28 V in, so the peak is
   1.46 A at a 1 A load. Boost mode at 4.5 V in: I_L(DC) is 1.31 A with
   little ripple. 4.7 µH is above the inner loop's 1.2/fSW = 1.2 µH minimum.
-- **Output caps:** 4 x 22 µF 16 V X5R 0805 (C98190), about 50 µF effective
-  at 5.3 V. C21 (47 µF 6.3 V) runs too close to its rating at 5.3 V and
-  goes.
+- **Output caps:** C46 to C49, 4 x 22 µF 25 V 0805 (C45783), about 50 µF
+  effective at 5.2 V; the 25 V part loses less capacitance under bias than
+  a 16 V one. C66 (100 nF 0402, C1525) sits across the VOUT and PGND pin
+  ends for the high-frequency loop (datasheet 8.2.2.5 and layout rule 1),
+  matching C25 on the input. The old 47 µF 6.3 V output cap ran too close
+  to its rating at 5.3 V and was removed.
 - **Compensation** (datasheet equations 24 to 26, worst case boost at
   4.5 V in and 1 A out, so D = 0.151): f_RHPZ = 129 kHz, crossover
   f_C = 20 kHz (below f_RHPZ/5 and fSW/10), G_EA = 190 µA/V, R_SENSE
@@ -260,6 +263,20 @@ rails. This revision raises it to 24V nominal.
   x = 179.85. The zone TVS (D10 to D13) sit beside each fuse with two vias
   to the zone plane and two to GND. The display's silkscreen outline is
   removed.
+- **Layout review against SLVSHG1 8.4.1:**
+  - C66 at the VOUT/PGND pin ends. To make room, the output caps moved
+    0.75 mm left, C25 moved 0.25 mm left, and the 5V_REG pour was widened
+    to x = 182.0.
+  - VCC (rule 6): the trace from pin 18 to C21 is 0.4 mm. C21's ground pad
+    has three vias to the PGND plane, plus NT1.
+  - AGND (rule 7): U3 AGND, DITH, R11, R63, R64, C50 and C51 are on their
+    own AGND net. It is a B.Cu island under U3 and an F.Cu pour around the
+    compensation and feedback parts. It joins GND only through NT1 (a net
+    tie) at C21's ground pad, so driver return current stays out of the
+    control ground. In1 above the island is solid GND.
+  - Thermal vias (rule 9): 8 vias from each of the VIN and VOUT pours to
+    their own B.Cu islands. They are marked as free vias so KiCad does not
+    reassign their net.
 
 **Mixed voltages:** each zone feeds only its own 8 ports, and the OR diodes
 power the logic from whichever zone is highest. So one board can run, for
@@ -386,6 +403,74 @@ zone's B.Cu pour.
   the zone's strings, which is harmless. No GPIO needed.
 - Place each LED next to its fuse, so a blown zone is visible at a glance.
 
+### Add: zone current and voltage monitoring
+
+**Done.** One INA226 per zone measures that zone's pixel current, rail voltage
+and power over I²C. The firmware uses it for calibration, a measured
+brightness limit and fault detection (see "Firmware plan: zone monitoring"
+below).
+
+- **Sensor:** U15 to U18, TI INA226AIDGSR (LCSC C49851, VSSOP-10, about $0.75,
+  39k in stock). Bus and shunt inputs work to 36 V, so 5, 12 and 24 V zones
+  all fit. The INA219 (26 V) is too close to a 24 V supply turned up. Powered
+  from +3V3 with a 100 nF bypass (C67 to C70).
+- **Shunt:** R77 to R80, 2 mΩ 2 W Vishay WSL10202L000FEA (C1711510, 23k in
+  stock), a 1020 wide-terminal part: the terminals are on the long sides, so
+  it bridges a 1 mm gap between two pours. A 2512 did not fit beside the
+  islands without moving the port terminals. At the 20 A fuse rating it drops
+  40 mV and dissipates 0.8 W. INA226 resolution with 2 mΩ: 2.5 µV shunt LSB =
+  1.25 mA, full scale ±81.92 mV = ±41 A. Bus LSB 1.25 mV.
+- **Where the shunt sits:** after the ideal diode, between the OR-diode tap
+  and the port PTCs, so it carries pixel current only (otherwise the logic
+  supply's current would show up in whichever zone has the highest voltage).
+  New net `Zn_D` (ideal-diode output): FET drain, LM74700 cathode, its 100 nF,
+  the zone TVS and the SS34 anode. The shunt joins `Zn_D` to `VZn` (ports).
+  VBUS reads `VZn`, the voltage the ports get.
+- **Input protection:** 10 Ω in series with IN+ and IN- (R83/R84, R86/R87,
+  R89/R90, R92/R93, 0402 C25077) and 1k with VBUS (R85, R88, R91, R94).
+  Checked against SBOS547C (rev. August 2026): IN+, IN- and VBUS absolute
+  maximum −0.3 to 40 V, 5 mA into any pin; operating bus range 0 to 36 V;
+  VBUS input impedance 830 kΩ (the 1k costs 0.12 % gain); 10 Ω per input is
+  TI's own fix for dV/dt overstress "up to the 40V rating". Addresses
+  (table 6-2): A1/A0 GND/GND 0x40, GND/VS 0x41, VS/GND 0x44, VS/VS 0x45.
+  **Known limit (accepted, October 2026):** the SMBJ26A (C726831) clamps at
+  42.1 V at its full 14.3 A 10/1000 µs rating, 2.1 V over the INA226 limit.
+  VBUS stays under 5 mA through its 1k; IN+ and IN- through 10 Ω do not.
+  Reaching that clamp takes a lightning-class surge; hot-plugging a supply
+  clamps near 30 to 33 V. Kept the SMBJ26A so 24 V supplies turned up to
+  26.4 V stay below breakdown. If boards go on long outdoor runs, add a
+  clamp diode on each INA226 input (chip side of the 10 Ω), or move to the
+  SMBJ24A (C123819, 38.9 V clamp, but breakdown from 26.7 V).
+- **Bus:** PIO I²C, **SDA on GPIO 44, SCL on GPIO 46** (this order keeps SDA
+  west of SCL down the input strip, so the two never cross). In2 route: up
+  from U1 between the LED traces, east along y ≈ 54 (north of the SWD and
+  PSRAM traces on B.Cu, which it does not cross), down the strip.
+  Pull-ups R81/R82 5.1k to +3V3 beside U16. Addresses set by A1/A0 to GND or
+  VS: zone 1 0x40, zone 2 0x41, zone 3 0x44, zone 4 0x45. ALERT not
+  connected; poll every frame or two.
+- **Layout, per zone:** the F.Cu drain island (was a `VZn` island with a via
+  field to the B.Cu `VZn` pour) is now `Zn_D` with no vias. The shunt bridges
+  from the island to a new F.Cu `VZn` patch with 13 to 21 thermal vias
+  (0.6/0.3, free) down to the B.Cu pour. Zone 1: shunt under the island,
+  INA226 above the TVS. Zone 2: the OR diode D5 turned 90° so its anode
+  sits on the island; the shunt took its old place. Zone 3: shunt below the
+  island, INA226 in the column right of it. Zone 4: shunt below the zone TVS
+  D13, with a B.Cu `VZ4` area (priority 36) carved out of `VZ3` under it;
+  `VZ3` still connects around both sides.
+- **Kelvin sense:** F.Cu traces leave the shunt pad ends where there is room
+  (zone 1 both sides, zones 3 and 4 on the `Zn_D` side); elsewhere the sense
+  via sits in the pour next to the pad end. Sense pairs cross to the INA226
+  on In1. The OR-diode anodes of D4, D6 and D7 reach their islands on In1
+  (0.6 mm). The I²C bus runs on In2 from the RP2350 (vias between the LED
+  traces at the top of U1) along y ≈ 55 and down the input strip; the 3.3 V
+  feed taps the In2 3.3 V trunk and runs on In1 between the zones.
+- **Silkscreen:** "5-24VDC" is 2.55 mm (was 3 mm) and starts 1.2 mm higher
+  to clear the zone 3 parts; two zone-border lines are trimmed around the
+  zone 2 OR diode and the zone 3 shunt.
+- Expected accuracy: the sense points sit at the shunt pad ends, so a few
+  percent of fixed gain error per zone is possible from pour resistance.
+  Calibrate each zone once against a known load.
+
 ### Change: 3.3V regulator
 
 - The ME6217C33 is rated 300 mA. The RP2350, SD card and PSRAM already use a
@@ -444,8 +529,8 @@ Checked in the datasheet (SLUSEG9E):
 - Rated for 10–47 µF of output capacitance. C53 (22 µF) sits at the
   regulator and C28 (10 µF) stays at the 3V3 node next to it: 32 µF, with
   C16, C42 and the 100 nF parts further out on the rail.
-- PG unused: leave open (the datasheet allows open or GND). The RP2350's own
-  brownout handles power-up.
+- PG unused: tied to GND (the datasheet allows open or GND), which adds
+  ground copper beside pin 1. The RP2350's own brownout handles power-up.
 
 **Inductor:** Murata DFE201612E-1R0M=P2 (LCSC C337892, 1 µH, 4 A,
 2.0 x 1.6 mm, 21k in stock). Same family as the DFE252012F in TI's
@@ -460,7 +545,10 @@ second choice.
 example rotated 90°: GND | SW | VIN along the bottom, the inductor below,
 a GND pour above with CIN (C52) and COUT (C53) bridging into it, and a
 +3V3 output pour that reaches C28, C29, TP2 and JP1, so the In2 +3V3 trunk
-is fed as before. The feedback divider sits above the IC, away from SW.
+is fed as before. FB and EN leave pins 5 and 4 through vias and run on
+B.Cu, so the top GND pour is unbroken from pins 1 and 6 round to CIN, as in
+TI's figure 8-24. The divider (R66, R67) sits left of COUT; R15 sits above
+the GND pour on the +5V copper.
 
 No JLC basic-library buck exists, so any choice pays the extended-part fee.
 
@@ -473,6 +561,10 @@ No JLC basic-library buck exists, so any choice pays the extended-part fee.
 - No 12V sense or power-good hardware. The firmware holds the LED outputs idle
   for a fixed time after boot (2 s today, `PIXEL_POWER_SETTLE_MS` in
   `src/core1_task.c`), which is long enough for the supply to settle.
+- With the zone monitors (see "Add: zone current and voltage monitoring"),
+  each zone's outputs can instead wait until its INA226 reads a stable rail,
+  and stay idle for zones with no supply. Keep the fixed delay as the
+  fallback if a monitor does not answer.
 
 ### Remove: front-panel header
 
@@ -551,7 +643,8 @@ moved right to (141, 66) to clear TRA.
   pulse. SD card or config error: red.
 - **Button:** on **GPIO 44**. Press: play or next show. Hold at power-up: clear
   Wi-Fi settings and start the setup access point.
-- **Spare:** GPIO 44 and 46 (as built). GPIO 46 had the display's I2C data
+- **Spare:** none left: GPIO 44 and 46 are the zone monitors' I²C bus (see
+  "Add: zone current and voltage monitoring"). GPIO 46 had the display's I2C data
   route; GPIO 44 (pad 55) would need an escape via in the pocket under IR_IN.
 
 ## GPIO map
@@ -563,9 +656,9 @@ moved right to (141, 66) to clear TRA.
 | 36 to 39 | microSD | microSD |
 | 40 | Panel: back | Button |
 | 41, 43, 45 | Panel: push, encoder B, encoder A | Status LED blue, red, green |
-| 44 | LVDS DATA_IN_EN | Spare |
+| 44 | LVDS DATA_IN_EN | Zone monitor I²C SDA |
 | 42 | IR in | IR in |
-| 46 | Display I2C data | Spare |
+| 46 | Display I2C data | Zone monitor I²C SCL |
 | 47 | Display I2C clock | PSRAM chip select (XIP_CS1) |
 
 ## Firmware plan
@@ -589,10 +682,74 @@ The C firmware's split stays: core 1 drives pixels, core 0 runs everything else
    board of this revision lights up, since the silkscreen will use the new
    numbers.
 
+10. **Zone monitoring** (INA226s at 0x40, 0x41, 0x44, 0x45; see below).
+
+### Firmware plan: zone monitoring
+
+The firmware knows which ports belong to each zone and what it is sending
+them, so changing one thing at a time and watching the zone's INA226 tells
+it a lot. Results are saved per port and per zone as a calibration profile,
+shown in the web UI.
+
+**Calibration** (on demand from the web UI, never automatically: the test
+patterns are visible). Run on the finished install, with final wiring and
+supplies, and again after moving anything.
+
+- **Idle draw:** all outputs dark, read each zone's baseline current. Pixel
+  ICs draw a little even when dark, so this is a rough count check.
+- **Per port, per colour:** light one port at a time with red, green and blue
+  at a few levels, everything else dark. Record the current added: a mA per
+  unit model for each colour on that string, measured with its real wire and
+  voltage drop.
+- **Pixel count:** light only pixel *k* on a port; if the zone current rises,
+  pixel *k* exists. A binary search finds the string length in about 10
+  steps (one lit pixel adds tens of mA, against the 1.25 mA resolution).
+  About 32 ports × 10 steps × 20 ms, roughly 6 s per board. Warn if the
+  count does not match the config from xLights.
+- **Brightness ceiling per port (string voltage drop):** ramp the port from
+  dark to full white in steps and plot current against level. A healthy string
+  rises in a straight line. A voltage-starved one bends over as the far
+  pixels lose headroom (brown or orange at the end of a 5 V string, drivers
+  dropping out of regulation on 12/24 V). Set the port's maximum just below
+  the bend. This sees the far end of the string without measuring there,
+  which VBUS cannot do: it only sees the board.
+- **Zone ceiling (supply capacity):** ramp a whole zone up in steps and watch
+  VBUS. The rail sags gradually with load (source resistance: supply, leads,
+  fuse, ideal diode), then drops sharply when the supply hits its current
+  limit or folds back. Cap the zone below that point, so the supply's rating
+  never has to be entered.
+- **Hard limits during every ramp:** stop at 3 A per port (PTC hold) or
+  20 A per zone (fuse), whichever comes first. Ramps never jump to full white,
+  so calibration cannot blow a fuse or trip a PTC.
+- **Source resistance:** sag between idle and a known load gives each
+  zone's source resistance. Keep the history: if it rises, a connection is
+  going bad.
+
+**During a show:**
+
+- **Brightness limiter, measured:** predict each port's current from the
+  frame data using its calibrated model, and scale a port down when it would
+  pass its ceiling (and the 3 A PTC hold). Scale the zone down when its
+  predicted total would pass the zone ceiling. Correct the model from the
+  measured zone current, so the limiter does not rely on estimates alone.
+- **Faults:** measured current well above prediction means a short or a
+  wrong config. Well below means a port has dropped out (a tripped PTC, an
+  unplugged string). Flag the zone in the web UI and on the status LED; the
+  one-port test then names the port.
+- **Supply checks:** report each zone's voltage. Refuse to drive a zone whose
+  voltage does not match its configured pixel voltage (24 V on a zone set up
+  for 5 V pixels). Zero volts on a zone means no supply or a blown fuse; the
+  blown-fuse LED tells which.
+- **Power-up:** release each zone's outputs once its rail is up and stable
+  (see "Power-up: wait, don't sense").
+- Expect a few percent of drift with temperature: fine for limits and
+  fault detection, not a precise watt meter.
+
 Related firmware work that does not depend on this board:
 
-- Per-port brightness limiter: estimate each string's current from the frame data
-  and scale that string down before it reaches the PTC's 4 A hold current.
+- Per-port brightness limiter from frame data alone, before the zone monitors
+  exist: estimate each string's current and scale that string down before it
+  reaches the PTC's 3 A hold current.
 - Faster SD reads: higher SPI clock and multi-sector reads.
 - Compressed FSEQ (zlib, small blocks) once shows get large.
 
@@ -603,7 +760,7 @@ Related firmware work that does not depend on this board:
   board. Hard ceiling.
 - RAM: double-buffered bit-planes cost 192 bytes per pixel row across all
   32 strings. About 1,000 rows fit easily in 520 KB.
-- Power from the board: 4 A per port (PTC hold), about 20 A per zone, 80 A
+- Power from the board: 3 A per port (PTC hold), about 20 A per zone, 80 A
   total. At 1,000 pixels per port that is 0.03 W per pixel on average, about
   5 to 10% of full white, so it needs the brightness limiter and careful show
   design.

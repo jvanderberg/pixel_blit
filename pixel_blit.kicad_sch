@@ -8110,7 +8110,7 @@
 			)
 			(embedded_fonts no)
 		)
-	)
+		)
 	(text "Reset Button\n"
 		(exclude_from_sim no)
 		(at 208.28 108.204 0)
@@ -8674,14 +8674,6 @@
 	(no_connect
 		(at 35.56 132.08)
 		(uuid "0520258b-11d3-4624-a762-85da498f1b07")
-	)
-	(no_connect
-		(at 156.21 116.84)
-		(uuid "0f82fc1f-0323-4c98-90db-0b8010b931e7")
-	)
-	(no_connect
-		(at 156.21 111.76)
-		(uuid "191eb47f-8417-4459-badc-cd782887e29f")
 	)
 	(no_connect
 		(at 35.56 147.32)
@@ -23929,6 +23921,8 @@
 			)
 		)
 	)
+	(global_label "ZMON_SDA" (shape bidirectional) (at 156.21 111.76 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a94c88b3-ac45-4e16-854d-9b13fe871cbe") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 111.76 0) (effects (font (size 1.27 1.27))) (hide yes)))
+	(global_label "ZMON_SCL" (shape bidirectional) (at 156.21 116.84 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "43e723e8-58c7-4499-a5c5-082caa9dd720") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 116.84 0) (effects (font (size 1.27 1.27))) (hide yes)))
 	(sheet_instances
 		(path "/"
 			(page "1")
