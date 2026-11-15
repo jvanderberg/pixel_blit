@@ -48742,7 +48742,7 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C48985875.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C52748007.pdf"
 			(at 240.03 48.26 0)
 			(effects
 				(font
@@ -48751,7 +48751,7 @@
 			)
 			(hide yes)
 		)
-		(property "Description" "1812L300/30GR; F1812; LUTE"
+		(property "Description" "1812L150/30GR; F1812; LUTE"
 			(at 240.03 48.26 0)
 			(effects
 				(font
@@ -48760,7 +48760,7 @@
 			)
 			(hide yes)
 		)
-		(property "ki_keywords" "1812L300/30GR C48985875 F1812 LUTE"
+		(property "ki_keywords" "1812L150/30GR C52748007 F1812 LUTE"
 			(at 240.03 48.26 0)
 			(effects
 				(font
@@ -48769,7 +48769,7 @@
 			)
 			(hide yes)
 		)
-		(property "LCSC" "C48985875"
+		(property "LCSC" "C52748007"
 			(at 240.03 48.26 0)
 			(effects
 				(font
@@ -48787,7 +48787,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer Part" "1812L300/30GR"
+		(property "Manufacturer Part" "1812L150/30GR"
 			(at 240.03 48.26 0)
 			(effects
 				(font

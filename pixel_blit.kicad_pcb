@@ -32142,7 +32142,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C48985875.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C52748007.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -32154,7 +32154,7 @@
 				)
 			)
 		)
-		(property "Description" "1812L300/30GR; F1812; LUTE"
+		(property "Description" "1812L150/30GR; F1812; LUTE"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -32166,7 +32166,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "1812L300/30GR C48985875 F1812 LUTE"
+		(property "ki_keywords" "1812L150/30GR C52748007 F1812 LUTE"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32190,7 +32190,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "1812L300/30GR"
+		(property "Manufacturer Part" "1812L150/30GR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32202,7 +32202,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C48985875"
+		(property "LCSC" "C52748007"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
