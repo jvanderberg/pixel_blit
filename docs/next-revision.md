@@ -626,7 +626,7 @@ No JLC basic-library buck exists, so any choice pays the extended-part fee.
 
 ### Keep
 
-- 32 outputs: SN74LVC8T245 level shifters, 47 ohm series resistors, PTC per
+- 32 outputs: SN74LVC8T245 level shifters, 150 ohm series resistors, PTC per
   port, four zones (5 to 24V, see above), each with its own input and blade fuse.
 - microSD on GPIO 36 to 39. Consider raising the SPI clock from 12.5 MHz (a
   firmware change) before anything else, for faster reads and uploads.
@@ -749,6 +749,47 @@ The RQ1 had 13,870. Both are the same TI die in the same DBV SOT-23-6 package
 with the same pinout; only the reel differs (250 vs 3,000 pieces). Only the
 ordering fields changed. The library symbol and footprint keep the
 `LM74700QDBVTQ1` name, and the footprint is identical.
+
+## Data-line resistors: 47 Ω → 150 Ω (November 2026)
+
+The 32 data resistors are now 150 Ω, 0402, UNI-ROYAL 0402WGF1500TCE (C25082,
+extended, like the 47 Ω it replaces). Only the fields changed. The goal is
+that a chewed or miswired cable does no damage that needs rework.
+
+- **Data shorted to GND:** each high bit drives 5 V / (150 + ~22 Ω driver)
+  ≈ 29 mA. That's within the SN74LVC8T245's 50 mA per output (and its
+  100 mA per chip). The resistor dissipates ~0.06 W while animating, about its
+  1/16 W rating. With 47 Ω it was 72 mA and ~0.12 W.
+- **Data shorted to the supply on a 5 V zone:** the SMF5.0A stays off (5 V
+  working voltage) and the output fights 5 V through 150 Ω, the same 29 mA.
+- **Not covered: data shorted to a 12 or 24 V zone supply.** The TVS sits on
+  the terminal side of the resistor and takes the fault current directly
+  until it fails, usually shorted, which leaves that port's data dead. A
+  33 V, 100 mA PTC per data line (e.g. LUTE 0603L010/33XR, C7472521) would
+  make it self-resetting, but there is no room.
+- **Signal:** 150 Ω into ~500 pF of cable is a ~75 ns time constant against
+  a 400 ns shortest WS281x pulse, and it is close to a matched source
+  termination for long runs (less overshoot than 47 Ω). QuinLED's Dig boards
+  ship 249 Ω for the same job. Check on the bench with the longest cable.
+
+## 5 V salvage jumper JP2 (November 2026)
+
+JP2, a bridged solder jumper like JP1, sits between D3's cathode (new net
+`5V_BB`) and `+5V`. Normally closed. If the TPS552872 buck-boost misbehaves
+(oscillates or regulates high), cut JP2 and feed 5 V into J38 pin 3: D1
+keeps it out of USB, and everything on `+5V` (3.3 V buck, level shifters,
+IR, LEDs) runs from the external supply. The buck-boost keeps running
+unloaded. JP1 does the same for 3.3 V (inject at J38 pin 5). A diode alone
+does not protect against an oscillating buck-boost: D3 peak-detects, so
+`+5V` would sit near the oscillation's peaks.
+
+- Board: JP2 at (186.3, 79.9), below D3, in the 5V_DIODE_POUR; 0.6 mm track
+  from D3 pad 1. The +5V stitching via at (187.27, 79.07) moved to
+  (188.2, 79.07) to clear JP2's pad 1. The bridge is 0.6 x 0.5 mm of copper
+  (net-tie pad groups), ample for ~0.6 A.
+- JP1's schematic Footprint field was empty, the long-standing schematic
+  parity warning; it is now filled. JP1 and JP2 are marked out of the BOM
+  and the position file in both schematic and board.
 
 ## GPIO map
 

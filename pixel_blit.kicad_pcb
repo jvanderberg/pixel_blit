@@ -7385,7 +7385,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7397,7 +7397,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7410,7 +7410,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7423,7 +7423,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7436,7 +7436,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7449,7 +7449,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7501,7 +7501,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7540,7 +7540,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7553,7 +7553,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8156,7 +8156,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -8168,7 +8168,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8181,7 +8181,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8194,7 +8194,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8207,7 +8207,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8220,7 +8220,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8272,7 +8272,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8311,7 +8311,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8324,7 +8324,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10225,7 +10225,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10237,7 +10237,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10250,7 +10250,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10263,7 +10263,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10276,7 +10276,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10289,7 +10289,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10341,7 +10341,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10380,7 +10380,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10393,7 +10393,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12719,7 +12719,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12731,7 +12731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12744,7 +12744,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12757,7 +12757,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12770,7 +12770,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12783,7 +12783,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12835,7 +12835,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12874,7 +12874,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12887,7 +12887,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15175,7 +15175,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -15187,7 +15187,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15200,7 +15200,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15213,7 +15213,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15226,7 +15226,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15239,7 +15239,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15291,7 +15291,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15330,7 +15330,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15343,7 +15343,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15745,7 +15745,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15757,7 +15757,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15770,7 +15770,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15783,7 +15783,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15796,7 +15796,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15809,7 +15809,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15861,7 +15861,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15900,7 +15900,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15913,7 +15913,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17115,7 +17115,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -17127,7 +17127,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17140,7 +17140,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17153,7 +17153,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17166,7 +17166,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17179,7 +17179,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17231,7 +17231,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17270,7 +17270,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17283,7 +17283,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18966,7 +18966,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18978,7 +18978,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18991,7 +18991,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19004,7 +19004,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19017,7 +19017,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19030,7 +19030,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19082,7 +19082,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19121,7 +19121,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19134,7 +19134,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19332,7 +19332,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19344,7 +19344,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19357,7 +19357,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19370,7 +19370,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19383,7 +19383,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19396,7 +19396,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19448,7 +19448,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19487,7 +19487,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19500,7 +19500,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21404,6 +21404,189 @@
 			)
 		)
 	)
+	(footprint "PixelBlit:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm"
+		(layer "F.Cu")
+		(uuid "316b75ec-790d-5d6c-92bc-e3fae0943339")
+		(at 186.3 79.9 -90)
+		(descr "SMD Solder Jumper, 1x1.5mm Pads, 0.3mm gap, bridged with 1 copper strip")
+		(tags "net tie solder jumper bridged")
+		(property "Reference" "JP2"
+			(at 1.83 -3.7 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0f8f1e20-1097-5c6c-872a-7df25e052b34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Bridged"
+			(at 0 1.9 90)
+			(layer "F.Fab")
+			(uuid "77040cc8-e79b-5972-9e0b-b03dc9ee2313")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67f35a14-5488-5d26-8c54-9f7b9c10b33c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c2a6e8f-afd9-599f-9ef9-0581f6e1f008")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/8d04fbd7-9fbd-46b0-a0f5-382a1948c380/62eb7fb3-1b38-5ce9-9ad6-d9ce68b55baf")
+		(sheetname "/Power/")
+		(sheetfile "Power.kicad_sch")
+		(zone_connect 1)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+		(net_tie_pad_groups "1, 2")
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -0.25 -0.3) (xy 0.25 -0.3) (xy 0.25 0.3) (xy -0.25 0.3)
+			)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.Cu")
+			(uuid "ee145d3c-44fa-59c2-a00f-e2f7be4e6fb4")
+		)
+		(fp_rect
+			(start -0.15 -0.75)
+			(end 0.15 0.75)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "3c5716f2-8dc6-57f0-ba5c-37353bb8c606")
+		)
+		(fp_line
+			(start -1.4 1)
+			(end -1.4 -1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b91b50e8-504a-59cb-8589-ff2a8c16f25c")
+		)
+		(fp_line
+			(start 1.4 1)
+			(end -1.4 1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "108fe67d-1963-5b6a-a6f8-714fb0719bb6")
+		)
+		(fp_line
+			(start -1.4 -1)
+			(end 1.4 -1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "01f8f27a-7e50-5a6a-906b-49d7fd7d220b")
+		)
+		(fp_line
+			(start 1.4 -1)
+			(end 1.4 1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b043e6d2-ffd5-5f14-94cb-2f1617e21b30")
+		)
+		(fp_line
+			(start 1.65 1.25)
+			(end -1.65 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0d55d037-c9fe-5011-958f-5f1642ffd522")
+		)
+		(fp_line
+			(start 1.65 1.25)
+			(end 1.65 -1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c0721838-e481-54d9-bb18-709becd0a296")
+		)
+		(fp_line
+			(start -1.65 -1.25)
+			(end -1.65 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9731bfed-708e-5d93-aca3-677c88f674cc")
+		)
+		(fp_line
+			(start -1.65 -1.25)
+			(end 1.65 -1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2684d0bc-4985-5b03-a8e0-3ba927449c24")
+		)
+		(pad "1" smd rect
+			(at -0.65 0 270)
+			(size 1 1.5)
+			(layers "F.Cu" "F.Mask")
+			(net "/Power/5V_BB")
+			(pintype "passive")
+			(uuid "d73a4eef-c738-5224-a9af-64d9214cd98d")
+		)
+		(pad "2" smd rect
+			(at 0.65 0 270)
+			(size 1 1.5)
+			(layers "F.Cu" "F.Mask")
+			(net "+5V")
+			(pintype "passive")
+			(uuid "2ddacf0e-a5f6-5f13-8af1-d5ff92195d4f")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "PixelBlit:C_0402"
 		(layer "F.Cu")
 		(uuid "31d97837-b4e0-4db7-b0f9-ca9adbb78d82")
@@ -21786,7 +21969,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21798,7 +21981,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21811,7 +21994,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21824,7 +22007,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21837,7 +22020,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21850,7 +22033,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21902,7 +22085,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21941,7 +22124,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21954,7 +22137,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26154,7 +26337,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -26166,7 +26349,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26179,7 +26362,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26192,7 +26375,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26205,7 +26388,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26218,7 +26401,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26270,7 +26453,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26309,7 +26492,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26322,7 +26505,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27247,7 +27430,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27259,7 +27442,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27272,7 +27455,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27285,7 +27468,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27298,7 +27481,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27311,7 +27494,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27363,7 +27546,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27402,7 +27585,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27415,7 +27598,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29276,7 +29459,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -29288,7 +29471,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29301,7 +29484,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29314,7 +29497,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29327,7 +29510,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29340,7 +29523,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29392,7 +29575,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29431,7 +29614,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29444,7 +29627,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30112,7 +30295,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30124,7 +30307,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30137,7 +30320,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30150,7 +30333,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30163,7 +30346,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30176,7 +30359,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30228,7 +30411,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30267,7 +30450,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30280,7 +30463,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36032,7 +36215,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36044,7 +36227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36057,7 +36240,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36070,7 +36253,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36083,7 +36266,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36096,7 +36279,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36148,7 +36331,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36187,7 +36370,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36200,7 +36383,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41463,7 +41646,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -41475,7 +41658,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41488,7 +41671,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41501,7 +41684,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41514,7 +41697,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41527,7 +41710,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41579,7 +41762,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41618,7 +41801,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41631,7 +41814,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42902,7 +43085,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -42914,7 +43097,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42927,7 +43110,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42940,7 +43123,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42953,7 +43136,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42966,7 +43149,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43018,7 +43201,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43057,7 +43240,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43070,7 +43253,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56390,7 +56573,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -56402,7 +56585,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56415,7 +56598,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56428,7 +56611,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56441,7 +56624,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56454,7 +56637,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56506,7 +56689,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56545,7 +56728,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56558,7 +56741,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57756,8 +57939,7 @@
 			(size 0.9 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+5V")
-			(pintype "passive")
+			(net "/Power/5V_BB")
 			(uuid "3db6e339-3582-4267-b183-d94b36450677")
 		)
 		(pad "2" smd roundrect
@@ -57801,7 +57983,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -57813,7 +57995,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57826,7 +58008,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57839,7 +58021,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57852,7 +58034,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57865,7 +58047,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57917,7 +58099,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57956,7 +58138,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57969,7 +58151,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58723,7 +58905,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -58735,7 +58917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58748,7 +58930,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58761,7 +58943,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58774,7 +58956,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58787,7 +58969,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58839,7 +59021,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58878,7 +59060,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58891,7 +59073,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62239,7 +62421,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -62251,7 +62433,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62264,7 +62446,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62277,7 +62459,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62290,7 +62472,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62303,7 +62485,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62355,7 +62537,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62394,7 +62576,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62407,7 +62589,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64875,7 +65057,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -64887,7 +65069,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64900,7 +65082,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64913,7 +65095,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64926,7 +65108,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64939,7 +65121,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64991,7 +65173,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -65030,7 +65212,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -65043,7 +65225,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66766,7 +66948,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -66778,7 +66960,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66791,7 +66973,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66804,7 +66986,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66817,7 +66999,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66830,7 +67012,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66882,7 +67064,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66921,7 +67103,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66934,7 +67116,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72841,7 +73023,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -72853,7 +73035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72866,7 +73048,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72879,7 +73061,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72892,7 +73074,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72905,7 +73087,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72957,7 +73139,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72996,7 +73178,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73009,7 +73191,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74607,7 +74789,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.199999 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -74619,7 +74801,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74632,7 +74814,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74645,7 +74827,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74658,7 +74840,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74671,7 +74853,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74723,7 +74905,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74762,7 +74944,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74775,7 +74957,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78131,7 +78313,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -78143,7 +78325,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78156,7 +78338,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78169,7 +78351,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78182,7 +78364,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78195,7 +78377,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78247,7 +78429,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78286,7 +78468,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78299,7 +78481,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81425,7 +81607,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -81437,7 +81619,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81450,7 +81632,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81463,7 +81645,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81476,7 +81658,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81489,7 +81671,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81541,7 +81723,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81580,7 +81762,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81593,7 +81775,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83238,7 +83420,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -83250,7 +83432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83263,7 +83445,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83276,7 +83458,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83289,7 +83471,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83302,7 +83484,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83354,7 +83536,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83393,7 +83575,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83406,7 +83588,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84509,7 +84691,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -84521,7 +84703,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84534,7 +84716,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84547,7 +84729,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84560,7 +84742,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84573,7 +84755,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84625,7 +84807,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84664,7 +84846,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84677,7 +84859,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86042,7 +86224,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -86054,7 +86236,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86067,7 +86249,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86080,7 +86262,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86093,7 +86275,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86106,7 +86288,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86158,7 +86340,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86197,7 +86379,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86210,7 +86392,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97171,7 +97353,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -97183,7 +97365,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97196,7 +97378,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97209,7 +97391,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97222,7 +97404,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97235,7 +97417,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97287,7 +97469,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97326,7 +97508,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97339,7 +97521,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97537,7 +97719,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47Ω"
+		(property "Value" "150Ω"
 			(at 0 0.2 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -97549,7 +97731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF470JTCE_C25118.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25082.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97562,7 +97744,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 47Ω 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 150Ω 0402 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97575,7 +97757,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25118"
+		(property "LCSC" "C25082"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97588,7 +97770,7 @@
 				)
 			)
 		)
-		(property "Stock" "468126"
+		(property "Stock" "682407"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97601,7 +97783,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0012USD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97653,7 +97835,7 @@
 				)
 			)
 		)
-		(property "Class" "Preferred Component"
+		(property "Class" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97692,7 +97874,7 @@
 				)
 			)
 		)
-		(property "Part" "0402WGF470JTCE"
+		(property "Part" "0402WGF1500TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97705,7 +97887,7 @@
 				)
 			)
 		)
-		(property "Resistance" "47Ω"
+		(property "Resistance" "150Ω"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -124891,7 +125073,7 @@
 		(uuid "03cc4bc8-8b02-47a0-9e07-7a1521139234")
 	)
 	(via
-		(at 187.27 79.07)
+		(at 188.2 79.07)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -129413,6 +129595,30 @@
 		(layer "F.Cu")
 		(net "S15_OUT")
 		(uuid "c19c7a27-b507-4c8b-b3dd-8709803e2115")
+	)
+	(segment
+		(start 186.3 78.3)
+		(end 186.3 79.25)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "/Power/5V_BB")
+		(uuid "04ad21bc-a806-5d5c-afe6-8228041b8f70")
+	)
+	(segment
+		(start 186.16 78)
+		(end 186.3 78.3)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "/Power/5V_BB")
+		(uuid "84c63403-4667-527c-adcc-683ed0fa04a7")
+	)
+	(segment
+		(start 186.16 77.43)
+		(end 186.16 78)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "/Power/5V_BB")
+		(uuid "de1a28c8-dd93-59f3-8bbf-342092f9af2d")
 	)
 	(segment
 		(start 105.23 80.4125)
@@ -134278,14 +134484,11 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 214.515908 79.654843) (xy 214.528597 79.658966) (xy 214.578096 79.694928) (xy 214.581091 79.69905)
-				(xy 214.6 79.75724) (xy 214.6 85.885319) (xy 214.595154 85.915912) (xy 214.591032 85.928598) (xy 214.55508 85.978089)
-				(xy 214.550959 85.981084) (xy 214.492771 86) (xy 210.21468 86) (xy 210.184087 85.995154) (xy 210.171401 85.991032)
-				(xy 210.121901 85.955068) (xy 210.121894 85.955058) (xy 210.1189 85.950936) (xy 210.1 85.892756)
-				(xy 210.1 81.000001) (xy 210.1 81) (xy 210.099999 81) (xy 208.81468 81) (xy 208.784087 80.995154)
-				(xy 208.771401 80.991032) (xy 208.721901 80.955068) (xy 208.721894 80.955058) (xy 208.7189 80.950936)
-				(xy 208.7 80.892756) (xy 208.7 79.76468) (xy 208.704843 79.734094) (xy 208.708965 79.721405) (xy 208.744923 79.671906)
-				(xy 208.745522 79.671471) (xy 208.749063 79.6689) (xy 208.807243 79.65) (xy 214.48532 79.65)
+				(xy 214.559191 79.668907) (xy 214.595155 79.718407) (xy 214.6 79.749) (xy 214.6 85.901) (xy 214.581093 85.959191)
+				(xy 214.531593 85.995155) (xy 214.501 86) (xy 210.199 86) (xy 210.140809 85.981093) (xy 210.104845 85.931593)
+				(xy 210.1 85.901) (xy 210.1 81.000001) (xy 210.1 81) (xy 210.099999 81) (xy 208.799 81) (xy 208.740809 80.981093)
+				(xy 208.704845 80.931593) (xy 208.7 80.901) (xy 208.7 79.749) (xy 208.718907 79.690809) (xy 208.768407 79.654845)
+				(xy 208.799 79.65) (xy 214.501 79.65)
 			)
 		)
 	)
@@ -134393,111 +134596,171 @@
 				(xy 209.077307 78.826536) (xy 209.135498 78.845443) (xy 209.164268 78.849999) (xy 209.198996 78.8555)
 				(xy 209.199 78.8555) (xy 209.760156 78.8555) (xy 209.827195 78.875185) (xy 209.87295 78.927989)
 				(xy 209.884156 78.9795) (xy 209.884156 79.3205) (xy 209.864471 79.387539) (xy 209.811667 79.433294)
-				(xy 209.760156 79.4445) (xy 208.807243 79.4445) (xy 208.743755 79.454553) (xy 208.743745 79.454556)
-				(xy 208.685569 79.473454) (xy 208.685567 79.473455) (xy 208.628327 79.502607) (xy 208.628323 79.502609)
-				(xy 208.624768 79.50519) (xy 208.624769 79.505191) (xy 208.624171 79.505624) (xy 208.578661 79.551128)
-				(xy 208.542706 79.600621) (xy 208.513517 79.657918) (xy 208.509399 79.670593) (xy 208.501873 79.701947)
-				(xy 208.497029 79.732539) (xy 208.4945 79.764672) (xy 208.4945 80.892755) (xy 208.504553 80.956243)
-				(xy 208.504556 80.956253) (xy 208.523453 81.014425) (xy 208.523455 81.014429) (xy 208.55263 81.071702)
-				(xy 208.552634 81.071708) (xy 208.569424 81.094824) (xy 208.579268 81.099483) (xy 208.585243 81.105172)
-				(xy 208.601109 81.121319) (xy 208.60111 81.12132) (xy 208.650612 81.157286) (xy 208.669706 81.167014)
-				(xy 208.707897 81.186474) (xy 208.720583 81.190596) (xy 208.751936 81.198123) (xy 208.782529 81.202969)
-				(xy 208.782542 81.20297) (xy 208.81466 81.205499) (xy 208.814674 81.205499) (xy 208.81468 81.2055)
-				(xy 209.760156 81.2055) (xy 209.827195 81.225185) (xy 209.87295 81.277989) (xy 209.884156 81.3295)
-				(xy 209.884156 98.84817) (xy 209.884155 98.848176) (xy 209.884156 98.848179) (xy 209.879131 98.883114)
-				(xy 209.874726 98.898112) (xy 209.836983 98.956855) (xy 209.836948 98.956885) (xy 209.836947 98.956887)
-				(xy 209.836945 98.956887) (xy 209.835614 98.958042) (xy 209.780753 98.985518) (xy 209.773195 98.987163)
-				(xy 209.746824 98.99) (xy 190.34233 98.99) (xy 190.342325 98.989999) (xy 190.342323 98.99) (xy 190.307389 98.984975)
-				(xy 190.29239 98.98057) (xy 190.233644 98.942827) (xy 190.233615 98.942793) (xy 190.233614 98.942793)
-				(xy 190.233613 98.942791) (xy 190.232457 98.941458) (xy 190.204977 98.886583) (xy 190.203332 98.879021)
-				(xy 190.2005 98.852668) (xy 190.2005 97.282295) (xy 190.2005 97.280249) (xy 190.200499 97.280247)
-				(xy 190.188868 97.22177) (xy 190.188867 97.221769) (xy 190.144552 97.155447) (xy 190.108146 97.131121)
-				(xy 190.088385 97.117917) (xy 190.083641 97.114024) (xy 190.07823 97.111132) (xy 190.078229 97.111131)
-				(xy 190.019752 97.0995) (xy 190.01975 97.0995) (xy 188.89233 97.0995) (xy 188.892325 97.099499)
-				(xy 188.892323 97.0995) (xy 188.857389 97.094475) (xy 188.84239 97.09007) (xy 188.783644 97.052327)
-				(xy 188.783615 97.052293) (xy 188.783614 97.052293) (xy 188.783613 97.052291) (xy 188.782457 97.050958)
-				(xy 188.754977 96.996083) (xy 188.753332 96.988521) (xy 188.7505 96.962168) (xy 188.7505 95.987295)
-				(xy 188.7505 95.985249) (xy 188.750499 95.985247) (xy 188.738868 95.92677) (xy 188.738867 95.926769)
-				(xy 188.694552 95.860447) (xy 188.658146 95.836121) (xy 188.638385 95.822917) (xy 188.633641 95.819024)
-				(xy 188.62823 95.816132) (xy 188.628229 95.816131) (xy 188.569752 95.8045) (xy 188.56975 95.8045)
-				(xy 188.4795 95.8045) (xy 188.470814 95.801949) (xy 188.461853 95.803238) (xy 188.437812 95.792259)
-				(xy 188.412461 95.784815) (xy 188.406533 95.777974) (xy 188.398297 95.774213) (xy 188.384007 95.751978)
-				(xy 188.366706 95.732011) (xy 188.364418 95.721496) (xy 188.360523 95.715435) (xy 188.3555 95.6805)
-				(xy 188.3555 95.5195) (xy 188.375185 95.452461) (xy 188.427989 95.406706) (xy 188.4795 95.3955)
-				(xy 188.569751 95.3955) (xy 188.613828 95.386732) (xy 188.638021 95.384349) (xy 188.661979 95.384349)
-				(xy 188.686172 95.386732) (xy 188.730248 95.3955) (xy 188.730249 95.3955) (xy 188.730252 95.3955)
-				(xy 188.921938 95.3955) (xy 188.988977 95.415185) (xy 189.034732 95.467989) (xy 189.035939 95.47072)
-				(xy 189.043741 95.488973) (xy 189.049751 95.503036) (xy 189.109921 95.571913) (xy 189.140758 95.59432)
-				(xy 189.159419 95.607879) (xy 189.216706 95.637071) (xy 189.227541 95.640592) (xy 189.258899 95.648122)
-				(xy 189.289496 95.652969) (xy 189.321649 95.6555) (xy 189.778864 95.6555) (xy 189.778876 95.6555)
-				(xy 189.794998 95.654867) (xy 189.797963 95.654633) (xy 189.810491 95.653648) (xy 189.826523 95.65175)
-				(xy 189.849432 95.64812) (xy 189.86415 95.645788) (xy 189.864675 95.645707) (xy 189.877268 95.643774)
-				(xy 189.877274 95.643774) (xy 189.881516 95.643102) (xy 189.881522 95.643102) (xy 189.888608 95.641978)
-				(xy 189.901081 95.640005) (xy 189.901081 95.640004) (xy 189.901099 95.640002) (xy 189.901126 95.639998)
-				(xy 189.923048 95.636525) (xy 189.942439 95.635) (xy 190.457562 95.635) (xy 190.476958 95.636526)
-				(xy 190.483023 95.637486) (xy 190.483023 95.637487) (xy 190.498867 95.639997) (xy 190.498886 95.64)
-				(xy 190.505897 95.64111) (xy 190.505897 95.641109) (xy 190.50637 95.641184) (xy 190.51307 95.642245)
-				(xy 190.513072 95.642246) (xy 190.513173 95.642267) (xy 190.517444 95.642938) (xy 190.518053 95.643035)
-				(xy 190.518066 95.643036) (xy 190.520598 95.643438) (xy 190.520631 95.643442) (xy 190.562001 95.649991)
-				(xy 190.562427 95.649997) (xy 190.571334 95.651408) (xy 190.572863 95.651653) (xy 190.573121 95.651693)
-				(xy 190.573344 95.651728) (xy 190.573363 95.651731) (xy 190.582624 95.652989) (xy 190.58665 95.653536)
-				(xy 190.587156 95.653569) (xy 190.587164 95.653473) (xy 190.596034 95.654165) (xy 190.605107 95.654875)
-				(xy 190.621122 95.6555) (xy 191.178864 95.6555) (xy 191.178876 95.6555) (xy 191.194998 95.654867)
-				(xy 191.197963 95.654633) (xy 191.210491 95.653648) (xy 191.226523 95.65175) (xy 191.249432 95.64812)
-				(xy 191.26415 95.645788) (xy 191.264675 95.645707) (xy 191.277268 95.643774) (xy 191.277274 95.643774)
-				(xy 191.281516 95.643102) (xy 191.281522 95.643102) (xy 191.288608 95.641978) (xy 191.301081 95.640005)
-				(xy 191.301081 95.640004) (xy 191.301099 95.640002) (xy 191.301126 95.639998) (xy 191.323048 95.636525)
-				(xy 191.342439 95.635) (xy 191.857562 95.635) (xy 191.876958 95.636526) (xy 191.883023 95.637486)
-				(xy 191.883023 95.637487) (xy 191.898867 95.639997) (xy 191.898886 95.64) (xy 191.905897 95.64111)
-				(xy 191.905897 95.641109) (xy 191.90637 95.641184) (xy 191.91307 95.642245) (xy 191.913072 95.642246)
-				(xy 191.913173 95.642267) (xy 191.917444 95.642938) (xy 191.918053 95.643035) (xy 191.918066 95.643036)
-				(xy 191.920598 95.643438) (xy 191.920631 95.643442) (xy 191.962001 95.649991) (xy 191.962427 95.649997)
-				(xy 191.971334 95.651408) (xy 191.972863 95.651653) (xy 191.973121 95.651693) (xy 191.973344 95.651728)
-				(xy 191.973363 95.651731) (xy 191.982624 95.652989) (xy 191.98665 95.653536) (xy 191.987156 95.653569)
-				(xy 191.987164 95.653473) (xy 191.996034 95.654165) (xy 192.005107 95.654875) (xy 192.021122 95.6555)
-				(xy 192.578864 95.6555) (xy 192.578876 95.6555) (xy 192.594998 95.654867) (xy 192.597963 95.654633)
-				(xy 192.610491 95.653648) (xy 192.626523 95.65175) (xy 192.649432 95.64812) (xy 192.66415 95.645788)
-				(xy 192.664675 95.645707) (xy 192.677268 95.643774) (xy 192.677274 95.643774) (xy 192.681516 95.643102)
-				(xy 192.681522 95.643102) (xy 192.688608 95.641978) (xy 192.701081 95.640005) (xy 192.701081 95.640004)
-				(xy 192.701099 95.640002) (xy 192.701126 95.639998) (xy 192.723048 95.636525) (xy 192.742439 95.635)
-				(xy 193.257562 95.635) (xy 193.276958 95.636526) (xy 193.283023 95.637486) (xy 193.283023 95.637487)
-				(xy 193.298867 95.639997) (xy 193.298886 95.64) (xy 193.305897 95.64111) (xy 193.305897 95.641109)
-				(xy 193.30637 95.641184) (xy 193.31307 95.642245) (xy 193.313072 95.642246) (xy 193.313173 95.642267)
-				(xy 193.317444 95.642938) (xy 193.318053 95.643035) (xy 193.318066 95.643036) (xy 193.320598 95.643438)
-				(xy 193.320631 95.643442) (xy 193.362001 95.649991) (xy 193.362427 95.649997) (xy 193.371334 95.651408)
-				(xy 193.372863 95.651653) (xy 193.373121 95.651693) (xy 193.373344 95.651728) (xy 193.373363 95.651731)
-				(xy 193.382624 95.652989) (xy 193.38665 95.653536) (xy 193.387156 95.653569) (xy 193.387164 95.653473)
-				(xy 193.396034 95.654165) (xy 193.405107 95.654875) (xy 193.421122 95.6555) (xy 193.792767 95.6555)
-				(xy 193.792771 95.6555) (xy 193.856303 95.645433) (xy 193.914491 95.626517) (xy 193.971773 95.597319)
-				(xy 193.975894 95.594324) (xy 194.021341 95.548867) (xy 194.021343 95.548863) (xy 194.021346 95.548861)
-				(xy 194.057288 95.499383) (xy 194.057288 95.499382) (xy 194.057293 95.499376) (xy 194.086474 95.442102)
-				(xy 194.090596 95.429416) (xy 194.098123 95.398063) (xy 194.102969 95.36747) (xy 194.1055 95.335319)
-				(xy 194.1055 92.30724) (xy 194.09544 92.243731) (xy 194.076531 92.185541) (xy 194.04734 92.128255)
-				(xy 194.044345 92.124133) (xy 193.998883 92.078673) (xy 193.949384 92.042711) (xy 193.892106 92.013526)
-				(xy 193.892103 92.013525) (xy 193.892101 92.013524) (xy 193.885537 92.011391) (xy 193.87941 92.0094)
-				(xy 193.879404 92.009399) (xy 193.848045 92.001871) (xy 193.848042 92.00187) (xy 193.84804 92.00187)
-				(xy 193.817475 91.99703) (xy 193.817458 91.997028) (xy 193.817457 91.997028) (xy 193.817454 91.997027)
-				(xy 193.817447 91.997027) (xy 193.785333 91.9945) (xy 193.78532 91.9945) (xy 190.234185 91.9945)
-				(xy 190.207466 91.986654) (xy 190.180006 91.982037) (xy 190.174406 91.976946) (xy 190.167146 91.974815)
-				(xy 190.148912 91.953772) (xy 190.128305 91.93504) (xy 190.124029 91.925056) (xy 190.121391 91.922011)
-				(xy 190.114411 91.902595) (xy 190.11104 91.890015) (xy 190.106849 91.854967) (xy 190.107026 91.84756)
-				(xy 190.107297 91.836158) (xy 190.125379 91.774577) (xy 190.130589 91.76603) (xy 190.147594 91.744101)
-				(xy 190.152646 91.738909) (xy 190.153332 91.738212) (xy 190.154343 91.735915) (xy 190.203972 91.629487)
-				(xy 190.2105 91.579901) (xy 190.210499 91.2201) (xy 190.203972 91.170513) (xy 190.153224 91.061684)
-				(xy 190.068316 90.976776) (xy 190.068315 90.976775) (xy 190.03636 90.961874) (xy 190.002005 90.931623)
-				(xy 189.909903 90.9195) (xy 189.909901 90.9195) (xy 189.490105 90.9195) (xy 189.490104 90.9195)
-				(xy 189.47439 90.921568) (xy 189.474388 90.921568) (xy 189.474386 90.921569) (xy 189.448553 90.924969)
-				(xy 189.443144 90.925323) (xy 189.441334 90.925643) (xy 189.439048 90.926709) (xy 189.438997 90.926734)
-				(xy 189.331681 90.976777) (xy 189.246776 91.061682) (xy 189.196027 91.170513) (xy 189.196026 91.170515)
-				(xy 189.1895 91.220094) (xy 189.1895 91.5799) (xy 189.189545 91.580447) (xy 189.189776 91.581996)
-				(xy 189.194968 91.621436) (xy 189.195322 91.626845) (xy 189.195643 91.628662) (xy 189.196724 91.630982)
-				(xy 189.196734 91.631003) (xy 189.246776 91.738316) (xy 189.248874 91.740414) (xy 189.270022 91.768664)
-				(xy 189.273249 91.774574) (xy 189.279041 91.78518) (xy 189.294174 91.84756) (xy 189.293926 91.857973)
-				(xy 189.289737 91.88711) (xy 189.28559 91.902589) (xy 189.249227 91.962251) (xy 189.186381 91.992782)
-				(xy 189.165814 91.9945) (xy 183.804 91.9945) (xy 183.736961 91.974815) (xy 183.691206 91.922011)
-				(xy 183.68 91.8705) (xy 183.68 76.431563) (xy 183.685023 76.396627) (xy 183.689427 76.381629) (xy 183.727172 76.322878)
-				(xy 183.7272 76.322853) (xy 183.727199 76.322853) (xy 183.728541 76.32169) (xy 183.78342 76.294211)
-				(xy 183.790979 76.292567) (xy 183.817332 76.289734) (xy 208.0305 76.289734)
+				(xy 209.760156 79.4445) (xy 208.798994 79.4445) (xy 208.766861 79.447029) (xy 208.736222 79.451881)
+				(xy 208.731717 79.452646) (xy 208.731714 79.452647) (xy 208.647617 79.488592) (xy 208.598115 79.524557)
+				(xy 208.570371 79.548797) (xy 208.523464 79.627305) (xy 208.504557 79.685494) (xy 208.504557 79.685497)
+				(xy 208.4945 79.748995) (xy 208.4945 80.901005) (xy 208.497029 80.933138) (xy 208.501881 80.963777)
+				(xy 208.502646 80.968282) (xy 208.502647 80.968285) (xy 208.502648 80.968287) (xy 208.538592 81.052383)
+				(xy 208.571633 81.09786) (xy 208.574557 81.101884) (xy 208.598797 81.129628) (xy 208.64524 81.157377)
+				(xy 208.677307 81.176536) (xy 208.735498 81.195443) (xy 208.764268 81.199999) (xy 208.798996 81.2055)
+				(xy 208.799 81.2055) (xy 209.760156 81.2055) (xy 209.827195 81.225185) (xy 209.87295 81.277989)
+				(xy 209.884156 81.3295) (xy 209.884156 98.84817) (xy 209.884155 98.848176) (xy 209.884156 98.848179)
+				(xy 209.879131 98.883114) (xy 209.874726 98.898112) (xy 209.836983 98.956855) (xy 209.836948 98.956885)
+				(xy 209.836947 98.956887) (xy 209.836945 98.956887) (xy 209.835614 98.958042) (xy 209.780753 98.985518)
+				(xy 209.773195 98.987163) (xy 209.746824 98.99) (xy 190.34233 98.99) (xy 190.342325 98.989999) (xy 190.342323 98.99)
+				(xy 190.307389 98.984975) (xy 190.29239 98.98057) (xy 190.233644 98.942827) (xy 190.233615 98.942793)
+				(xy 190.233614 98.942793) (xy 190.233613 98.942791) (xy 190.232457 98.941458) (xy 190.204977 98.886583)
+				(xy 190.203332 98.879021) (xy 190.2005 98.852668) (xy 190.2005 97.282295) (xy 190.2005 97.280249)
+				(xy 190.200499 97.280247) (xy 190.188868 97.22177) (xy 190.188867 97.221769) (xy 190.144552 97.155447)
+				(xy 190.108146 97.131121) (xy 190.088385 97.117917) (xy 190.083641 97.114024) (xy 190.07823 97.111132)
+				(xy 190.078229 97.111131) (xy 190.019752 97.0995) (xy 190.01975 97.0995) (xy 188.89233 97.0995)
+				(xy 188.892325 97.099499) (xy 188.892323 97.0995) (xy 188.857389 97.094475) (xy 188.84239 97.09007)
+				(xy 188.783644 97.052327) (xy 188.783615 97.052293) (xy 188.783614 97.052293) (xy 188.783613 97.052291)
+				(xy 188.782457 97.050958) (xy 188.754977 96.996083) (xy 188.753332 96.988521) (xy 188.7505 96.962168)
+				(xy 188.7505 95.987295) (xy 188.7505 95.985249) (xy 188.750499 95.985247) (xy 188.738868 95.92677)
+				(xy 188.738867 95.926769) (xy 188.694552 95.860447) (xy 188.658146 95.836121) (xy 188.638385 95.822917)
+				(xy 188.633641 95.819024) (xy 188.62823 95.816132) (xy 188.628229 95.816131) (xy 188.569752 95.8045)
+				(xy 188.56975 95.8045) (xy 188.4795 95.8045) (xy 188.470814 95.801949) (xy 188.461853 95.803238)
+				(xy 188.437812 95.792259) (xy 188.412461 95.784815) (xy 188.406533 95.777974) (xy 188.398297 95.774213)
+				(xy 188.384007 95.751978) (xy 188.366706 95.732011) (xy 188.364418 95.721496) (xy 188.360523 95.715435)
+				(xy 188.3555 95.6805) (xy 188.3555 95.5195) (xy 188.375185 95.452461) (xy 188.427989 95.406706)
+				(xy 188.4795 95.3955) (xy 188.569751 95.3955) (xy 188.613828 95.386732) (xy 188.638021 95.384349)
+				(xy 188.661979 95.384349) (xy 188.686172 95.386732) (xy 188.730248 95.3955) (xy 188.730249 95.3955)
+				(xy 188.730252 95.3955) (xy 188.921938 95.3955) (xy 188.988977 95.415185) (xy 189.034732 95.467989)
+				(xy 189.035939 95.47072) (xy 189.043741 95.488973) (xy 189.049751 95.503036) (xy 189.109921 95.571913)
+				(xy 189.140758 95.59432) (xy 189.159419 95.607879) (xy 189.216706 95.637071) (xy 189.227541 95.640592)
+				(xy 189.258899 95.648122) (xy 189.289496 95.652969) (xy 189.321649 95.6555) (xy 189.778864 95.6555)
+				(xy 189.778876 95.6555) (xy 189.794998 95.654867) (xy 189.797963 95.654633) (xy 189.810491 95.653648)
+				(xy 189.826523 95.65175) (xy 189.849432 95.64812) (xy 189.86415 95.645788) (xy 189.864675 95.645707)
+				(xy 189.877268 95.643774) (xy 189.877274 95.643774) (xy 189.881516 95.643102) (xy 189.881522 95.643102)
+				(xy 189.888608 95.641978) (xy 189.901081 95.640005) (xy 189.901081 95.640004) (xy 189.901099 95.640002)
+				(xy 189.901126 95.639998) (xy 189.923048 95.636525) (xy 189.942439 95.635) (xy 190.457562 95.635)
+				(xy 190.476958 95.636526) (xy 190.483023 95.637486) (xy 190.483023 95.637487) (xy 190.498867 95.639997)
+				(xy 190.498886 95.64) (xy 190.505897 95.64111) (xy 190.505897 95.641109) (xy 190.50637 95.641184)
+				(xy 190.51307 95.642245) (xy 190.513072 95.642246) (xy 190.513173 95.642267) (xy 190.517444 95.642938)
+				(xy 190.518053 95.643035) (xy 190.518066 95.643036) (xy 190.520598 95.643438) (xy 190.520631 95.643442)
+				(xy 190.562001 95.649991) (xy 190.562427 95.649997) (xy 190.571334 95.651408) (xy 190.572863 95.651653)
+				(xy 190.573121 95.651693) (xy 190.573344 95.651728) (xy 190.573363 95.651731) (xy 190.582624 95.652989)
+				(xy 190.58665 95.653536) (xy 190.587156 95.653569) (xy 190.587164 95.653473) (xy 190.596034 95.654165)
+				(xy 190.605107 95.654875) (xy 190.621122 95.6555) (xy 191.178864 95.6555) (xy 191.178876 95.6555)
+				(xy 191.194998 95.654867) (xy 191.197963 95.654633) (xy 191.210491 95.653648) (xy 191.226523 95.65175)
+				(xy 191.249432 95.64812) (xy 191.26415 95.645788) (xy 191.264675 95.645707) (xy 191.277268 95.643774)
+				(xy 191.277274 95.643774) (xy 191.281516 95.643102) (xy 191.281522 95.643102) (xy 191.288608 95.641978)
+				(xy 191.301081 95.640005) (xy 191.301081 95.640004) (xy 191.301099 95.640002) (xy 191.301126 95.639998)
+				(xy 191.323048 95.636525) (xy 191.342439 95.635) (xy 191.857562 95.635) (xy 191.876958 95.636526)
+				(xy 191.883023 95.637486) (xy 191.883023 95.637487) (xy 191.898867 95.639997) (xy 191.898886 95.64)
+				(xy 191.905897 95.64111) (xy 191.905897 95.641109) (xy 191.90637 95.641184) (xy 191.91307 95.642245)
+				(xy 191.913072 95.642246) (xy 191.913173 95.642267) (xy 191.917444 95.642938) (xy 191.918053 95.643035)
+				(xy 191.918066 95.643036) (xy 191.920598 95.643438) (xy 191.920631 95.643442) (xy 191.962001 95.649991)
+				(xy 191.962427 95.649997) (xy 191.971334 95.651408) (xy 191.972863 95.651653) (xy 191.973121 95.651693)
+				(xy 191.973344 95.651728) (xy 191.973363 95.651731) (xy 191.982624 95.652989) (xy 191.98665 95.653536)
+				(xy 191.987156 95.653569) (xy 191.987164 95.653473) (xy 191.996034 95.654165) (xy 192.005107 95.654875)
+				(xy 192.021122 95.6555) (xy 192.578864 95.6555) (xy 192.578876 95.6555) (xy 192.594998 95.654867)
+				(xy 192.597963 95.654633) (xy 192.610491 95.653648) (xy 192.626523 95.65175) (xy 192.649432 95.64812)
+				(xy 192.66415 95.645788) (xy 192.664675 95.645707) (xy 192.677268 95.643774) (xy 192.677274 95.643774)
+				(xy 192.681516 95.643102) (xy 192.681522 95.643102) (xy 192.688608 95.641978) (xy 192.701081 95.640005)
+				(xy 192.701081 95.640004) (xy 192.701099 95.640002) (xy 192.701126 95.639998) (xy 192.723048 95.636525)
+				(xy 192.742439 95.635) (xy 193.257562 95.635) (xy 193.276958 95.636526) (xy 193.283023 95.637486)
+				(xy 193.283023 95.637487) (xy 193.298867 95.639997) (xy 193.298886 95.64) (xy 193.305897 95.64111)
+				(xy 193.305897 95.641109) (xy 193.30637 95.641184) (xy 193.31307 95.642245) (xy 193.313072 95.642246)
+				(xy 193.313173 95.642267) (xy 193.317444 95.642938) (xy 193.318053 95.643035) (xy 193.318066 95.643036)
+				(xy 193.320598 95.643438) (xy 193.320631 95.643442) (xy 193.362001 95.649991) (xy 193.362427 95.649997)
+				(xy 193.371334 95.651408) (xy 193.372863 95.651653) (xy 193.373121 95.651693) (xy 193.373344 95.651728)
+				(xy 193.373363 95.651731) (xy 193.382624 95.652989) (xy 193.38665 95.653536) (xy 193.387156 95.653569)
+				(xy 193.387164 95.653473) (xy 193.396034 95.654165) (xy 193.405107 95.654875) (xy 193.421122 95.6555)
+				(xy 193.792767 95.6555) (xy 193.792771 95.6555) (xy 193.856303 95.645433) (xy 193.914491 95.626517)
+				(xy 193.971773 95.597319) (xy 193.975894 95.594324) (xy 194.021341 95.548867) (xy 194.021343 95.548863)
+				(xy 194.021346 95.548861) (xy 194.057288 95.499383) (xy 194.057288 95.499382) (xy 194.057293 95.499376)
+				(xy 194.086474 95.442102) (xy 194.090596 95.429416) (xy 194.098123 95.398063) (xy 194.102969 95.36747)
+				(xy 194.1055 95.335319) (xy 194.1055 92.30724) (xy 194.09544 92.243731) (xy 194.076531 92.185541)
+				(xy 194.04734 92.128255) (xy 194.044345 92.124133) (xy 193.998883 92.078673) (xy 193.949384 92.042711)
+				(xy 193.892106 92.013526) (xy 193.892103 92.013525) (xy 193.892101 92.013524) (xy 193.885537 92.011391)
+				(xy 193.87941 92.0094) (xy 193.879404 92.009399) (xy 193.848045 92.001871) (xy 193.848042 92.00187)
+				(xy 193.84804 92.00187) (xy 193.817475 91.99703) (xy 193.817458 91.997028) (xy 193.817457 91.997028)
+				(xy 193.817454 91.997027) (xy 193.817447 91.997027) (xy 193.785333 91.9945) (xy 193.78532 91.9945)
+				(xy 190.234185 91.9945) (xy 190.207466 91.986654) (xy 190.180006 91.982037) (xy 190.174406 91.976946)
+				(xy 190.167146 91.974815) (xy 190.148912 91.953772) (xy 190.128305 91.93504) (xy 190.124029 91.925056)
+				(xy 190.121391 91.922011) (xy 190.114411 91.902595) (xy 190.11104 91.890015) (xy 190.106849 91.854967)
+				(xy 190.107026 91.84756) (xy 190.107297 91.836158) (xy 190.125379 91.774577) (xy 190.130589 91.76603)
+				(xy 190.147594 91.744101) (xy 190.152646 91.738909) (xy 190.153332 91.738212) (xy 190.154343 91.735915)
+				(xy 190.203972 91.629487) (xy 190.2105 91.579901) (xy 190.210499 91.2201) (xy 190.203972 91.170513)
+				(xy 190.153224 91.061684) (xy 190.068316 90.976776) (xy 190.068315 90.976775) (xy 190.03636 90.961874)
+				(xy 190.002005 90.931623) (xy 189.909903 90.9195) (xy 189.909901 90.9195) (xy 189.490105 90.9195)
+				(xy 189.490104 90.9195) (xy 189.47439 90.921568) (xy 189.474388 90.921568) (xy 189.474386 90.921569)
+				(xy 189.448553 90.924969) (xy 189.443144 90.925323) (xy 189.441334 90.925643) (xy 189.439048 90.926709)
+				(xy 189.438997 90.926734) (xy 189.331681 90.976777) (xy 189.246776 91.061682) (xy 189.196027 91.170513)
+				(xy 189.196026 91.170515) (xy 189.1895 91.220094) (xy 189.1895 91.5799) (xy 189.189545 91.580447)
+				(xy 189.189776 91.581996) (xy 189.194968 91.621436) (xy 189.195322 91.626845) (xy 189.195643 91.628662)
+				(xy 189.196724 91.630982) (xy 189.196734 91.631003) (xy 189.246776 91.738316) (xy 189.248874 91.740414)
+				(xy 189.270022 91.768664) (xy 189.273249 91.774574) (xy 189.279041 91.78518) (xy 189.294174 91.84756)
+				(xy 189.293926 91.857973) (xy 189.289737 91.88711) (xy 189.28559 91.902589) (xy 189.249227 91.962251)
+				(xy 189.186381 91.992782) (xy 189.165814 91.9945) (xy 183.804 91.9945) (xy 183.736961 91.974815)
+				(xy 183.691206 91.922011) (xy 183.68 91.8705) (xy 183.68 81.097852) (xy 185.05 81.097852) (xy 185.0564 81.15737)
+				(xy 185.056402 81.157377) (xy 185.106646 81.292088) (xy 185.106648 81.292091) (xy 185.192807 81.407185)
+				(xy 185.192809 81.407187) (xy 185.192812 81.40719) (xy 185.307906 81.49335) (xy 185.307913 81.493354)
+				(xy 185.44262 81.543596) (xy 185.442627 81.543598) (xy 185.449468 81.544333) (xy 185.502138 81.549998)
+				(xy 185.502155 81.549999) (xy 185.502172 81.55) (xy 186.05 81.55) (xy 186.55 81.55) (xy 187.097828 81.55)
+				(xy 187.097836 81.55) (xy 187.097847 81.549999) (xy 187.13356 81.546158) (xy 187.157372 81.543598)
+				(xy 187.157379 81.543596) (xy 187.292086 81.493354) (xy 187.292093 81.49335) (xy 187.407187 81.40719)
+				(xy 187.40719 81.407187) (xy 187.49335 81.292093) (xy 187.493354 81.292086) (xy 187.543596 81.157379)
+				(xy 187.543598 81.157372) (xy 187.545069 81.143689) (xy 187.549998 81.09786) (xy 187.55 81.097827)
+				(xy 187.55 80.8) (xy 186.55 80.8) (xy 186.55 81.55) (xy 186.05 81.55) (xy 186.05 80.8) (xy 185.05 80.8)
+				(xy 185.05 81.097852) (xy 183.68 81.097852) (xy 183.68 80.002146) (xy 185.05 80.002146) (xy 185.05 80.002155)
+				(xy 185.05 80.3) (xy 187.55 80.3) (xy 187.55 80.002172) (xy 187.549999 80.002155) (xy 187.549998 80.002146)
+				(xy 187.549998 80.002138) (xy 187.543598 79.942628) (xy 187.543596 79.942621) (xy 187.543596 79.94262)
+				(xy 187.493354 79.807913) (xy 187.49335 79.807906) (xy 187.40719 79.692812) (xy 187.407188 79.69281)
+				(xy 187.407186 79.692808) (xy 187.314465 79.623396) (xy 187.314464 79.623396) (xy 187.289507 79.598439)
+				(xy 187.275878 79.580233) (xy 187.253112 79.527921) (xy 187.252467 79.524343) (xy 187.251658 79.515297)
+				(xy 187.251461 79.514769) (xy 187.251567 79.51428) (xy 187.2505 79.502344) (xy 187.2505 78.732295)
+				(xy 187.2505 78.730249) (xy 187.250499 78.730247) (xy 187.238868 78.67177) (xy 187.238867 78.671769)
+				(xy 187.194552 78.605447) (xy 187.158146 78.581121) (xy 187.138385 78.567917) (xy 187.133641 78.564024)
+				(xy 187.12823 78.561132) (xy 187.128229 78.561131) (xy 187.069752 78.5495) (xy 187.06975 78.5495)
+				(xy 186.942333 78.5495) (xy 186.920881 78.54763) (xy 186.91155 78.545991) (xy 186.90872 78.54459)
+				(xy 186.907392 78.544475) (xy 186.90302 78.543191) (xy 186.903303 78.542224) (xy 186.88719 78.538111)
+				(xy 186.886935 78.538797) (xy 186.884087 78.537734) (xy 186.883247 78.537105) (xy 186.881499 78.536659)
+				(xy 186.878792 78.535423) (xy 186.879354 78.53419) (xy 186.867378 78.525223) (xy 186.857623 78.522355)
+				(xy 186.853009 78.517025) (xy 186.848927 78.515006) (xy 186.845012 78.508477) (xy 186.832934 78.499433)
+				(xy 186.831907 78.500324) (xy 186.830992 78.499268) (xy 186.830097 78.497309) (xy 186.828184 78.495877)
+				(xy 186.826358 78.493438) (xy 186.827827 78.492337) (xy 186.823577 78.48303) (xy 186.81189 78.469532)
+				(xy 186.801988 78.435757) (xy 186.801968 78.435712) (xy 186.801961 78.435663) (xy 186.801755 78.434226)
+				(xy 186.8005 78.41663) (xy 186.8005 78.329878) (xy 186.800617 78.324494) (xy 186.800852 78.319087)
+				(xy 186.801201 78.313729) (xy 186.804332 78.277832) (xy 186.803335 78.272186) (xy 186.801917 78.261438)
+				(xy 186.800973 78.250664) (xy 186.8005 78.239841) (xy 186.8005 78.234109) (xy 186.8005 78.234108)
+				(xy 186.790477 78.196702) (xy 186.789938 78.194618) (xy 186.788892 78.190427) (xy 186.781409 78.148056)
+				(xy 186.774783 78.133859) (xy 186.771891 78.122262) (xy 186.772425 78.109294) (xy 186.76824 78.089314)
+				(xy 186.768577 78.075097) (xy 186.77469 78.054276) (xy 186.774766 78.052451) (xy 186.775557 78.051324)
+				(xy 186.786661 78.013502) (xy 186.792086 78.004602) (xy 186.810284 77.981463) (xy 186.883524 77.908224)
+				(xy 186.883524 77.908223) (xy 186.883528 77.90822) (xy 186.944719 77.788126) (xy 186.94472 77.788121)
+				(xy 186.9605 77.688493) (xy 186.9605 77.171506) (xy 186.960499 77.171501) (xy 186.946246 77.081509)
+				(xy 186.946246 77.081508) (xy 186.94472 77.071877) (xy 186.944719 77.071875) (xy 186.944719 77.071874)
+				(xy 186.883528 76.95178) (xy 186.883526 76.951778) (xy 186.883523 76.951774) (xy 186.788225 76.856476)
+				(xy 186.788221 76.856473) (xy 186.78822 76.856472) (xy 186.668126 76.795281) (xy 186.668124 76.79528)
+				(xy 186.668121 76.795279) (xy 186.668119 76.795278) (xy 186.66812 76.795278) (xy 186.568497 76.7795)
+				(xy 186.568493 76.7795) (xy 186.568488 76.7795) (xy 185.751512 76.7795) (xy 185.751507 76.7795)
+				(xy 185.751501 76.7795) (xy 185.651882 76.795277) (xy 185.651878 76.795278) (xy 185.531786 76.856468)
+				(xy 185.531771 76.856477) (xy 185.436477 76.951771) (xy 185.436468 76.951786) (xy 185.375278 77.071878)
+				(xy 185.375277 77.071881) (xy 185.3595 77.171501) (xy 185.3595 77.688497) (xy 185.375278 77.788119)
+				(xy 185.375279 77.788121) (xy 185.37528 77.788124) (xy 185.375281 77.788126) (xy 185.436472 77.90822)
+				(xy 185.436473 77.908221) (xy 185.436476 77.908225) (xy 185.531774 78.003523) (xy 185.531776 78.003524)
+				(xy 185.53178 78.003528) (xy 185.593352 78.0349) (xy 185.621129 78.054237) (xy 185.621639 78.054708)
+				(xy 185.632723 78.065176) (xy 185.636926 78.068809) (xy 185.6384 78.070168) (xy 185.655376 78.09848)
+				(xy 185.673256 78.12622) (xy 185.674059 78.129638) (xy 185.674331 78.130091) (xy 185.674311 78.13071)
+				(xy 185.676435 78.139743) (xy 185.678589 78.151937) (xy 185.67859 78.15194) (xy 185.678591 78.151944)
+				(xy 185.681848 78.158925) (xy 185.686791 78.171187) (xy 185.689663 78.179576) (xy 185.689677 78.179892)
+				(xy 185.692123 78.187646) (xy 185.693606 78.193184) (xy 185.711617 78.224377) (xy 185.714213 78.229108)
+				(xy 185.716699 78.233882) (xy 185.719084 78.238716) (xy 185.774239 78.356905) (xy 185.784461 78.390688)
+				(xy 185.786549 78.404409) (xy 185.777174 78.473647) (xy 185.731878 78.526809) (xy 185.728157 78.529245)
+				(xy 185.661286 78.549496) (xy 185.660239 78.5495) (xy 185.530247 78.5495) (xy 185.47177 78.561131)
+				(xy 185.471769 78.561131) (xy 185.471768 78.561132) (xy 185.471765 78.561133) (xy 185.471759 78.561138)
+				(xy 185.405447 78.605447) (xy 185.361138 78.671759) (xy 185.361133 78.671765) (xy 185.361132 78.671768)
+				(xy 185.361132 78.671769) (xy 185.361131 78.67177) (xy 185.3495 78.730247) (xy 185.3495 78.730249)
+				(xy 185.3495 79.495613) (xy 185.349499 79.495617) (xy 185.3495 79.49562) (xy 185.344475 79.530555)
+				(xy 185.338067 79.552374) (xy 185.309853 79.601922) (xy 185.307374 79.604585) (xy 185.300594 79.610675)
+				(xy 185.300289 79.61115) (xy 185.299834 79.611357) (xy 185.290925 79.619361) (xy 185.192809 79.692811)
+				(xy 185.106648 79.807907) (xy 185.106646 79.80791) (xy 185.056402 79.942621) (xy 185.0564 79.942628)
+				(xy 185.05 80.002146) (xy 183.68 80.002146) (xy 183.68 76.431563) (xy 183.685023 76.396627) (xy 183.689427 76.381629)
+				(xy 183.727172 76.322878) (xy 183.7272 76.322853) (xy 183.727199 76.322853) (xy 183.728541 76.32169)
+				(xy 183.78342 76.294211) (xy 183.790979 76.292567) (xy 183.817332 76.289734) (xy 208.0305 76.289734)
 			)
 		)
 	)
@@ -147802,11 +148065,11 @@
 				(xy 72.103318 79.974362) (xy 72.060465 79.900138) (xy 71.999862 79.839535) (xy 71.925638 79.796682)
 				(xy 71.842853 79.7745) (xy 71.757147 79.7745) (xy 71.674362 79.796682) (xy 71.600138 79.839535)
 				(xy 71.539535 79.900138) (xy 71.496682 79.974362) (xy 71.4745 80.057147) (xy 53.3355 80.057147)
-				(xy 53.3355 79.017273) (xy 186.8695 79.017273) (xy 186.8695 79.122727) (xy 186.896793 79.224587)
-				(xy 186.896794 79.224589) (xy 186.896794 79.22459) (xy 186.949518 79.31591) (xy 186.94952 79.315913)
-				(xy 187.024087 79.39048) (xy 187.115413 79.443207) (xy 187.217273 79.4705) (xy 187.217275 79.4705)
-				(xy 187.322725 79.4705) (xy 187.322727 79.4705) (xy 187.424587 79.443207) (xy 187.515913 79.39048)
-				(xy 187.59048 79.315913) (xy 187.643207 79.224587) (xy 187.6705 79.122727) (xy 187.6705 79.017273)
+				(xy 53.3355 79.017273) (xy 187.7995 79.017273) (xy 187.7995 79.122727) (xy 187.826793 79.224587)
+				(xy 187.826794 79.224589) (xy 187.826794 79.22459) (xy 187.879518 79.31591) (xy 187.87952 79.315913)
+				(xy 187.954087 79.39048) (xy 188.045413 79.443207) (xy 188.147273 79.4705) (xy 188.147275 79.4705)
+				(xy 188.252725 79.4705) (xy 188.252727 79.4705) (xy 188.354587 79.443207) (xy 188.445913 79.39048)
+				(xy 188.52048 79.315913) (xy 188.573207 79.224587) (xy 188.6005 79.122727) (xy 188.6005 79.017273)
 				(xy 190.6995 79.017273) (xy 190.6995 79.122727) (xy 190.726793 79.224587) (xy 190.726794 79.224589)
 				(xy 190.726794 79.22459) (xy 190.779518 79.31591) (xy 190.77952 79.315913) (xy 190.854087 79.39048)
 				(xy 190.945413 79.443207) (xy 191.047273 79.4705) (xy 191.047275 79.4705) (xy 191.152725 79.4705)
@@ -147856,12 +148119,12 @@
 				(xy 191.254588 78.696793) (xy 191.254587 78.696793) (xy 191.152727 78.6695) (xy 191.047273 78.6695)
 				(xy 190.945413 78.696793) (xy 190.945412 78.696793) (xy 190.94541 78.696794) (xy 190.945409 78.696794)
 				(xy 190.854089 78.749518) (xy 190.779518 78.824089) (xy 190.726794 78.915409) (xy 190.726794 78.91541)
-				(xy 190.726793 78.915412) (xy 190.726793 78.915413) (xy 190.6995 79.017273) (xy 187.6705 79.017273)
-				(xy 187.643207 78.915413) (xy 187.59048 78.824087) (xy 187.515913 78.74952) (xy 187.499219 78.739882)
-				(xy 187.424589 78.696794) (xy 187.424588 78.696793) (xy 187.424587 78.696793) (xy 187.322727 78.6695)
-				(xy 187.217273 78.6695) (xy 187.115413 78.696793) (xy 187.115412 78.696793) (xy 187.11541 78.696794)
-				(xy 187.115409 78.696794) (xy 187.024089 78.749518) (xy 186.949518 78.824089) (xy 186.896794 78.915409)
-				(xy 186.896794 78.91541) (xy 186.896793 78.915412) (xy 186.896793 78.915413) (xy 186.8695 79.017273)
+				(xy 190.726793 78.915412) (xy 190.726793 78.915413) (xy 190.6995 79.017273) (xy 188.6005 79.017273)
+				(xy 188.573207 78.915413) (xy 188.52048 78.824087) (xy 188.445913 78.74952) (xy 188.429219 78.739882)
+				(xy 188.354589 78.696794) (xy 188.354588 78.696793) (xy 188.354587 78.696793) (xy 188.252727 78.6695)
+				(xy 188.147273 78.6695) (xy 188.045413 78.696793) (xy 188.045412 78.696793) (xy 188.04541 78.696794)
+				(xy 188.045409 78.696794) (xy 187.954089 78.749518) (xy 187.879518 78.824089) (xy 187.826794 78.915409)
+				(xy 187.826794 78.91541) (xy 187.826793 78.915412) (xy 187.826793 78.915413) (xy 187.7995 79.017273)
 				(xy 53.3355 79.017273) (xy 53.3355 78.327147) (xy 77.4845 78.327147) (xy 77.4845 78.412853) (xy 77.506682 78.495638)
 				(xy 77.549535 78.569862) (xy 77.610138 78.630465) (xy 77.684362 78.673318) (xy 77.767147 78.6955)
 				(xy 77.767149 78.6955) (xy 77.852851 78.6955) (xy 77.852853 78.6955) (xy 77.935638 78.673318) (xy 78.009862 78.630465)
@@ -153429,13 +153692,13 @@
 				(xy 214.699862 80.739535) (xy 214.625638 80.696682) (xy 214.542853 80.6745) (xy 214.542851 80.6745)
 				(xy 214.457149 80.6745) (xy 214.457147 80.6745) (xy 214.374362 80.696682) (xy 214.300138 80.739535)
 				(xy 214.239535 80.800138) (xy 214.196682 80.874362) (xy 214.1745 80.957148) (xy 214.1745 81.042849)
-				(xy 214.174499 81.04285) (xy 181.7005 81.04285) (xy 181.7005 79.017273) (xy 186.8695 79.017273)
-				(xy 186.8695 79.122727) (xy 186.872478 79.133842) (xy 186.895172 79.21854) (xy 186.895173 79.218542)
-				(xy 186.896793 79.224587) (xy 186.896794 79.224589) (xy 186.896794 79.22459) (xy 186.915979 79.257819)
-				(xy 186.94952 79.315913) (xy 187.024087 79.39048) (xy 187.115413 79.443207) (xy 187.217273 79.4705)
-				(xy 187.217275 79.4705) (xy 187.322725 79.4705) (xy 187.322727 79.4705) (xy 187.424587 79.443207)
-				(xy 187.515913 79.39048) (xy 187.59048 79.315913) (xy 187.643207 79.224587) (xy 187.6705 79.122727)
-				(xy 187.6705 79.017273) (xy 190.6995 79.017273) (xy 190.6995 79.122727) (xy 190.702478 79.133842)
+				(xy 214.174499 81.04285) (xy 181.7005 81.04285) (xy 181.7005 79.017273) (xy 187.7995 79.017273)
+				(xy 187.7995 79.122727) (xy 187.802478 79.133842) (xy 187.825172 79.21854) (xy 187.825173 79.218542)
+				(xy 187.826793 79.224587) (xy 187.826794 79.224589) (xy 187.826794 79.22459) (xy 187.845979 79.257819)
+				(xy 187.87952 79.315913) (xy 187.954087 79.39048) (xy 188.045413 79.443207) (xy 188.147273 79.4705)
+				(xy 188.147275 79.4705) (xy 188.252725 79.4705) (xy 188.252727 79.4705) (xy 188.354587 79.443207)
+				(xy 188.445913 79.39048) (xy 188.52048 79.315913) (xy 188.573207 79.224587) (xy 188.6005 79.122727)
+				(xy 188.6005 79.017273) (xy 190.6995 79.017273) (xy 190.6995 79.122727) (xy 190.702478 79.133842)
 				(xy 190.725172 79.21854) (xy 190.725173 79.218542) (xy 190.726793 79.224587) (xy 190.726794 79.224589)
 				(xy 190.726794 79.22459) (xy 190.745979 79.257819) (xy 190.77952 79.315913) (xy 190.854087 79.39048)
 				(xy 190.945413 79.443207) (xy 191.047273 79.4705) (xy 191.047275 79.4705) (xy 191.152725 79.4705)
@@ -153492,13 +153755,13 @@
 				(xy 191.152727 78.6695) (xy 191.152725 78.6695) (xy 191.047274 78.6695) (xy 191.047273 78.6695)
 				(xy 191.009506 78.679619) (xy 190.946837 78.696411) (xy 190.945408 78.696793) (xy 190.854093 78.749514)
 				(xy 190.779514 78.824093) (xy 190.726753 78.915478) (xy 190.726751 78.915485) (xy 190.726754 78.915522)
-				(xy 190.726584 78.916189) (xy 190.6995 79.017273) (xy 187.6705 79.017273) (xy 187.643207 78.915413)
-				(xy 187.641264 78.912048) (xy 187.590481 78.824089) (xy 187.59048 78.824087) (xy 187.515913 78.74952)
-				(xy 187.511879 78.747191) (xy 187.424589 78.696794) (xy 187.424588 78.696793) (xy 187.424587 78.696793)
-				(xy 187.322727 78.6695) (xy 187.322725 78.6695) (xy 187.217274 78.6695) (xy 187.217273 78.6695)
-				(xy 187.179506 78.679619) (xy 187.116837 78.696411) (xy 187.115408 78.696793) (xy 187.024093 78.749514)
-				(xy 186.949514 78.824093) (xy 186.896753 78.915478) (xy 186.896751 78.915485) (xy 186.896754 78.915522)
-				(xy 186.896584 78.916189) (xy 186.8695 79.017273) (xy 181.7005 79.017273) (xy 181.7005 78.157147)
+				(xy 190.726584 78.916189) (xy 190.6995 79.017273) (xy 188.6005 79.017273) (xy 188.573207 78.915413)
+				(xy 188.571264 78.912048) (xy 188.520481 78.824089) (xy 188.52048 78.824087) (xy 188.445913 78.74952)
+				(xy 188.441879 78.747191) (xy 188.354589 78.696794) (xy 188.354588 78.696793) (xy 188.354587 78.696793)
+				(xy 188.252727 78.6695) (xy 188.252725 78.6695) (xy 188.147274 78.6695) (xy 188.147273 78.6695)
+				(xy 188.109506 78.679619) (xy 188.046837 78.696411) (xy 188.045408 78.696793) (xy 187.954093 78.749514)
+				(xy 187.879514 78.824093) (xy 187.826753 78.915478) (xy 187.826751 78.915485) (xy 187.826754 78.915522)
+				(xy 187.826584 78.916189) (xy 187.7995 79.017273) (xy 181.7005 79.017273) (xy 181.7005 78.157147)
 				(xy 216.4745 78.157147) (xy 216.4745 78.242853) (xy 216.496682 78.325638) (xy 216.539535 78.399862)
 				(xy 216.600138 78.460465) (xy 216.674362 78.503318) (xy 216.757147 78.5255) (xy 216.757149 78.5255)
 				(xy 216.842851 78.5255) (xy 216.842853 78.5255) (xy 216.925638 78.503318) (xy 216.999862 78.460465)
