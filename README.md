@@ -36,7 +36,8 @@ remote.
 - **Output Channels**: 32 independent LED string outputs
   - 3.3 V to 5 V level shifting (4× SN74LVC8T245)
   - 47 Ω series resistor on every data line
-  - 3 A / 30 V resettable fuse (PTC) on every port
+  - 3 A / 30 V resettable fuse (PTC) on every port; rated 2 A continuous per port
+    and 16 A per zone (PTC hold derates with temperature)
   - Screw terminals (3.5 mm pitch): power, data, ground
 
 - **Power Zones**: 4 zones of 8 outputs each
@@ -72,9 +73,9 @@ Zone inputs 1-4 (5-24 V each)
 ```
 
 The logic supply runs from whichever zones are powered, so any one input is
-enough to run the board. USB can power the logic alone. A 4-pin header (3.3 V,
-5 V, VIN, GND) allows external supplies; see the notes on the schematic before
-using it.
+enough to run the board. USB can power the logic alone. A 5-pin header (VIN
+through a 1.5 A PTC, GND, 5 V, GND, 3.3 V) allows external supplies; see the
+notes on the schematic before using it.
 
 ## Signal Path
 
@@ -119,9 +120,9 @@ zone 3 S16-S23, zone 4 S24-S31.
 
 | Type | Count | Notes |
 |------|-------|-------|
-| Resistors | 86 | 47 Ω series resistors, regulator feedback, LED resistors, zone shunts and sense resistors |
+| Resistors | 87 | 47 Ω series resistors, USB termination, regulator feedback, LED resistors, zone shunts and sense resistors |
 | Capacitors | 67 | Decoupling, regulator input and output, ideal-diode charge pumps |
-| Fuses | 36 | 32 port PTCs, 4 blade fuse holders |
+| Fuses | 37 | 32 port PTCs, 1 expansion-header PTC, 4 blade fuse holders |
 | ICs and modules | 18 | MCU, flash, PSRAM, RM2, 4 level shifters, 2 regulators, 4 ideal-diode controllers, 4 INA226 zone monitors |
 | MOSFETs | 4 | BSC014N06NS, one per zone input (ideal diode) |
 | Diodes and LEDs | 52 | 32 data-line TVS, zone TVS, OR diodes, IR clamp, USB protection, status and fuse LEDs |

@@ -8110,7 +8110,324 @@
 			)
 			(embedded_fonts no)
 		)
+			(symbol "PixelBlit:0402,27Ω"
+		(pin_numbers
+			(hide yes)
 		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 1.778 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27Ω"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0402"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25100"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "74739"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.004USD"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "12"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Preferred Component"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "0402WGF270JTCE"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "27Ω"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "Thick Film Resistors"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Overload Voltage (Max)" "50V"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating Temperature Range" "-55°C~+155°C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±200ppm/°C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "0402,27Ω_0_1"
+			(rectangle
+				(start -1.016 2.54)
+				(end 1.016 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "0402,27Ω_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
 	(text "Reset Button\n"
 		(exclude_from_sim no)
 		(at 208.28 108.204 0)
@@ -8831,16 +9148,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 133.35) (xy 95.25 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e1ab8d0-989b-41d2-a299-e7edee572311")
-	)
-	(wire
-		(pts
 			(xy 24.13 149.86) (xy 35.56 149.86)
 		)
 		(stroke
@@ -9241,16 +9548,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 140.97) (xy 88.9 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45a59024-de97-4cc7-8193-063604f78c7d")
-	)
-	(wire
-		(pts
 			(xy 166.37 59.69) (xy 156.21 59.69)
 		)
 		(stroke
@@ -9448,16 +9745,6 @@
 			(type default)
 		)
 		(uuid "5c5330c9-bce8-4dfd-b983-6e57c90ccaf6")
-	)
-	(wire
-		(pts
-			(xy 95.25 140.97) (xy 95.25 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5da92005-83b3-4288-8c69-310903eec11d")
 	)
 	(wire
 		(pts
@@ -10538,16 +10825,6 @@
 			(type default)
 		)
 		(uuid "dcd77cae-f936-48a1-86bd-9d6563e27447")
-	)
-	(wire
-		(pts
-			(xy 95.25 133.35) (xy 88.9 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcdf8292-fc79-4b41-843f-07cdb806c433")
 	)
 	(wire
 		(pts
@@ -16177,6 +16454,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C92589" (at 81.28 185.42 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "2178af91-0bfe-4490-a9a4-726a74ec6738")
 		)
@@ -23921,8 +24199,15 @@
 			)
 		)
 	)
-	(global_label "ZMON_SDA" (shape bidirectional) (at 156.21 111.76 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a94c88b3-ac45-4e16-854d-9b13fe871cbe") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 111.76 0) (effects (font (size 1.27 1.27))) (hide yes)))
-	(global_label "ZMON_SCL" (shape bidirectional) (at 156.21 116.84 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "43e723e8-58c7-4499-a5c5-082caa9dd720") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 116.84 0) (effects (font (size 1.27 1.27))) (hide yes)))
+	(global_label "ZMON_SDA" (shape bidirectional) (at 156.21 111.76 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8bfb6bb3-ae77-43fe-afc9-9b020769d401") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 111.76 0) (effects (font (size 1.27 1.27))) (hide yes)))
+	(global_label "ZMON_SCL" (shape bidirectional) (at 156.21 116.84 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0b3733f7-9bba-49db-9022-7813f97dac3f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 116.84 0) (effects (font (size 1.27 1.27))) (hide yes)))
+	(symbol (lib_id "PixelBlit:0402,27Ω") (at 91.44 135.89 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "1e0621dc-0f05-4150-a2e6-9971a91f55dd") (property "Reference" "R95" (at 91.44 134.62 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "27Ω" (at 91.44 137.16 0) (effects (font (size 0.8 0.8)) (justify left)) (hide yes)) (property "Footprint" "PixelBlit:R_0402" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "LCSC" "C25100" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Stock" "74739" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Price" "0.004USD" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Process" "SMT" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Minimum Qty" "20" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Attrition Qty" "12" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Class" "Preferred Component" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Category" "Resistors,Chip Resistor - Surface Mount" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Part" "0402WGF270JTCE" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Resistance" "27Ω" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Power(Watts)" "62.5mW" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Type" "Thick Film Resistors" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Overload Voltage (Max)" "50V" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Operating Temperature Range" "-55°C~+155°C" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Tolerance" "±1%" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Temperature Coefficient" "±200ppm/°C" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (pin "1" (uuid "9722ad6a-4cc6-4575-bc71-9684660af1b6")) (pin "2" (uuid "f1735e9b-3347-4085-bbb3-11f80023990b")) (instances (project "pixel_blit" (path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d" (reference "R95") (unit 1)))))
+	(symbol (lib_id "PixelBlit:0402,27Ω") (at 91.44 138.43 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "cd89076d-3033-4d6b-8da9-745922a7ce0c") (property "Reference" "R96" (at 91.44 139.7 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "27Ω" (at 91.44 142.24 0) (effects (font (size 0.8 0.8)) (justify left)) (hide yes)) (property "Footprint" "PixelBlit:R_0402" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "LCSC" "C25100" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Stock" "74739" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Price" "0.004USD" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Process" "SMT" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Minimum Qty" "20" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Attrition Qty" "12" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Class" "Preferred Component" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Category" "Resistors,Chip Resistor - Surface Mount" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Part" "0402WGF270JTCE" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Resistance" "27Ω" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Power(Watts)" "62.5mW" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Type" "Thick Film Resistors" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Overload Voltage (Max)" "50V" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Operating Temperature Range" "-55°C~+155°C" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Tolerance" "±1%" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Temperature Coefficient" "±200ppm/°C" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (pin "1" (uuid "027acb7e-1e66-44a4-962a-b722c4088da2")) (pin "2" (uuid "59c53a66-74a8-4d7c-8fdb-8d7a22840715")) (instances (project "pixel_blit" (path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d" (reference "R96") (unit 1)))))
+	(wire (pts (xy 87.63 135.89) (xy 87.63 133.35)) (stroke (width 0) (type default)) (uuid "5a9e0d9f-e0f8-4e35-9bb9-fdb294971a76"))
+	(wire (pts (xy 87.63 133.35) (xy 88.9 133.35)) (stroke (width 0) (type default)) (uuid "c20f7e5b-0311-4e50-8ff6-27efa629ba9e"))
+	(wire (pts (xy 87.63 138.43) (xy 87.63 140.97)) (stroke (width 0) (type default)) (uuid "c50c0d31-9f5f-4af2-b464-8206ed203a44"))
+	(wire (pts (xy 87.63 140.97) (xy 88.9 140.97)) (stroke (width 0) (type default)) (uuid "54d62a64-6c12-4903-870e-d4b5e52f6bb8"))
+	(text "R95/R96 27R: USB series termination required by the RP2350 datasheet" (exclude_from_sim no) (at 71.12 149.86 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1f28cc3a-205f-4ff5-bcae-1642ba3c8f64"))
 	(sheet_instances
 		(path "/"
 			(page "1")
