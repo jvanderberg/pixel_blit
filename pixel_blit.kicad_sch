@@ -233,6 +233,199 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "EasyEDA:LW31135N11E"
+			(pin_names
+				(offset 1.016)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 7.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LW31135N11E"
+				(at 0 -7.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA:LW31135N11E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210916/EE8A48C6079CFE591538A0D38B025F5E.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" "LW31135N11E; UDFN-4_L1.0-W1.0-P0.65-TL; Lewa Micro"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "ki_keywords" "C47018729 LW31135N11E Lewa Micro UDFN-4_L1.0-W1.0-P0.65-TL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "LCSC" "C47018729"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Manufacturer" "Lewa Micro"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Manufacturer Part" "LW31135N11E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "LW31135N11E_0_1"
+				(polyline
+					(pts
+						(xy 7.112 -5.08) (xy 7.21106 -5.070239) (xy 7.306403 -5.041331) (xy 7.39423 -4.994387) (xy 7.47121 -4.93121)
+						(xy 7.534387 -4.85423) (xy 7.581331 -4.766403) (xy 7.610239 -4.67106) (xy 7.62 -4.572) (xy 7.610239 4.67106)
+						(xy 7.581331 4.766403) (xy 7.534387 4.85423) (xy 7.47121 4.93121) (xy 7.39423 4.994387) (xy 7.306403 5.041331)
+						(xy 7.21106 5.070239) (xy 7.112 5.08) (xy -7.21106 5.070239) (xy -7.306403 5.041331) (xy -7.39423 4.994387)
+						(xy -7.47121 4.93121) (xy -7.534387 4.85423) (xy -7.581331 4.766403) (xy -7.610239 4.67106) (xy -7.62 4.572)
+						(xy -7.610239 -4.67106) (xy -7.581331 -4.766403) (xy -7.534387 -4.85423) (xy -7.47121 -4.93121)
+						(xy -7.39423 -4.994387) (xy -7.306403 -5.041331) (xy -7.21106 -5.070239) (xy -7.112 -5.08) (xy 7.112 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -6.35 3.81)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "JLCImport:APS6404L-3SQR-SN_C5333729"
 			(pin_names
 				(offset 1.016)
@@ -8110,323 +8303,323 @@
 			)
 			(embedded_fonts no)
 		)
-			(symbol "PixelBlit:0402,27Ω"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "R"
-			(at 1.778 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+		(symbol "PixelBlit:0402,27Ω"
+			(pin_numbers
+				(hide yes)
 			)
-		)
-		(property "Value" "27Ω"
-			(at 0 0 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
+			(pin_names
+				(offset 0)
 			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at -1.778 0 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25100"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "74739"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "12"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Preferred Component"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0402WGF270JTCE"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "27Ω"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "62.5mW"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "50V"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±200ppm/°C"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "0402,27Ω_0_1"
-			(rectangle
-				(start -1.016 2.54)
-				(end 1.016 -2.54)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "0402,27Ω_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 1.27)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 1.778 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
+					(justify left)
 				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
+			)
+			(property "Value" "27Ω"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 0.8 0.8)
 					)
 				)
 			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 1.27)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
+			(property "Footprint" "PCM_JLCPCB:R_0402"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C25100"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Stock" "74739"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Price" "0.004USD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Process" "SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Minimum Qty" "20"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Attrition Qty" "12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Class" "Preferred Component"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Category" "Resistors,Chip Resistor - Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "0402WGF270JTCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "27Ω"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power(Watts)" "62.5mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Type" "Thick Film Resistors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Overload Voltage (Max)" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Operating Temperature Range" "-55°C~+155°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±200ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402,27Ω_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0402,27Ω_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
 						)
 					)
 				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
 						)
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
-		(embedded_fonts no)
-	)
 	)
 	(text "Reset Button\n"
 		(exclude_from_sim no)
@@ -8581,12 +8774,6 @@
 		(uuid "0858ae61-715e-462b-a319-3cf562ed2ba8")
 	)
 	(junction
-		(at 199.39 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a14ce73-3505-4c02-8610-ba36e2f7dbaa")
-	)
-	(junction
 		(at 142.24 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8687,12 +8874,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ff75cb2-71eb-417a-967d-16a9214d3cb8")
-	)
-	(junction
-		(at 207.01 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "52769277-7fca-42cd-9d78-e0521d6e4821")
 	)
 	(junction
 		(at 129.54 22.86)
@@ -8988,6 +9169,12 @@
 		(color 0 0 0 0)
 		(uuid "faedabb7-c5a0-4e59-8357-0df68979cf38")
 	)
+	(junction
+		(at 205.74 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e86a362-851c-513d-9e5c-ff7a735a41d8")
+	)
 	(no_connect
 		(at 35.56 132.08)
 		(uuid "0520258b-11d3-4624-a762-85da498f1b07")
@@ -8995,6 +9182,10 @@
 	(no_connect
 		(at 35.56 147.32)
 		(uuid "999b95a5-4d15-434b-804c-c9f91b439d3f")
+	)
+	(no_connect
+		(at 156.21 139.7)
+		(uuid "912a7415-834d-536a-9dc8-3a5b0530bac9")
 	)
 	(wire
 		(pts
@@ -9005,16 +9196,6 @@
 			(type default)
 		)
 		(uuid "00009aef-5b03-464b-89e8-c391d3743d02")
-	)
-	(wire
-		(pts
-			(xy 173.99 139.7) (xy 173.99 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "004149c4-4620-46fe-a206-1e193388d3b3")
 	)
 	(wire
 		(pts
@@ -9358,16 +9539,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 148.59) (xy 193.04 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25ed5bc0-ce82-4fd2-869b-53aefb6190c0")
-	)
-	(wire
-		(pts
 			(xy 73.66 187.96) (xy 73.66 190.5)
 		)
 		(stroke
@@ -9495,16 +9666,6 @@
 			(type default)
 		)
 		(uuid "3dfa0bb5-b981-4b18-ad5a-1e91c3da73be")
-	)
-	(wire
-		(pts
-			(xy 173.99 151.13) (xy 199.39 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40708aa9-907d-4176-81b7-c596e6edfee3")
 	)
 	(wire
 		(pts
@@ -9748,16 +9909,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 140.97) (xy 199.39 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e2261fe-a736-4362-b3ea-1269ed75943f")
-	)
-	(wire
-		(pts
 			(xy 96.52 194.31) (xy 110.49 194.31)
 		)
 		(stroke
@@ -9915,16 +10066,6 @@
 			(type default)
 		)
 		(uuid "759eef00-3fc6-408a-8688-1f64249a9351")
-	)
-	(wire
-		(pts
-			(xy 176.53 148.59) (xy 193.04 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "768ef183-cac7-4f18-a6df-e3a3fbdceaac")
 	)
 	(wire
 		(pts
@@ -10185,16 +10326,6 @@
 			(type default)
 		)
 		(uuid "975dac8a-bd35-4360-9ae2-f91055290583")
-	)
-	(wire
-		(pts
-			(xy 212.09 140.97) (xy 207.01 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99c82a9c-9b58-42d3-b822-b348f3135395")
 	)
 	(wire
 		(pts
@@ -10505,16 +10636,6 @@
 			(type default)
 		)
 		(uuid "b59935a6-d47d-4cc8-8313-503ce9947f6c")
-	)
-	(wire
-		(pts
-			(xy 156.21 139.7) (xy 173.99 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5d054fc-ddd0-4156-824c-caf05d6ecd62")
 	)
 	(wire
 		(pts
@@ -10975,16 +11096,6 @@
 			(type default)
 		)
 		(uuid "e9e7167b-2e32-491e-8658-d7407aec9154")
-	)
-	(wire
-		(pts
-			(xy 199.39 140.97) (xy 193.04 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edbb0211-a871-4167-9e91-7fb2006cb650")
 	)
 	(wire
 		(pts
@@ -11944,30 +12055,6 @@
 			)
 		)
 	)
-	(global_label "VREG_FB"
-		(shape input)
-		(at 176.53 148.59 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8635a54d-546c-4391-9b01-8fe6fda0aef2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 187.619 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "STRING1"
 		(shape input)
 		(at 95.25 54.61 180)
@@ -12157,30 +12244,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "VREG_LX"
-		(shape input)
-		(at 176.53 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b8f3373c-6b16-446f-b44a-1886a4f7c512")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 187.498 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -16454,7 +16517,15 @@
 				)
 			)
 		)
-		(property "LCSC" "C92589" (at 81.28 185.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C92589"
+			(at 81.28 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2178af91-0bfe-4490-a9a4-726a74ec6738")
 		)
@@ -18664,164 +18735,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PixelBlit:AOTA-B201610S3R3-101-T")
-		(at 199.39 146.05 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7713e772-c1cc-49b2-8230-0009d5a5bb6a")
-		(property "Reference" "L1"
-			(at 201.168 147.574 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" ""
-			(at 199.39 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PixelBlit:IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20241210/8ED7235334351200B2CE75E3CBC0DAAD.pdf"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "AOTA-B201610S3R3-101-T"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ABRACON"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C42411119"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "AOTA-B201610S3R3-101-T"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Inductance" "3.3uH"
-			(at 197.104 149.606 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "LCSC" "C42411119"
-			(at 199.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "104a6ae7-74cd-43b5-a081-637476137b78")
-		)
-		(pin "2"
-			(uuid "0c4f5584-a9ae-474b-bc93-92ef8695c71c")
-		)
-		(instances
-			(project "pixel_blit"
-				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PixelBlit:+3V3")
 		(at 129.54 22.86 0)
 		(unit 1)
@@ -18973,84 +18886,6 @@
 			(project "pixel_blit"
 				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
 					(reference "#PWR0114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PixelBlit:PWR_FLAG")
-		(at 207.01 140.97 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "82d6c541-403d-4d17-8c74-c613051bbdc6")
-		(property "Reference" "#FLG01"
-			(at 207.01 142.875 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 207.01 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 207.01 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 207.01 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 207.01 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4e06e0a0-c0fd-470a-915a-af20deaaa24d")
-		)
-		(instances
-			(project "pixel_blit"
-				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -24199,15 +24034,1304 @@
 			)
 		)
 	)
-	(global_label "ZMON_SDA" (shape bidirectional) (at 156.21 111.76 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8bfb6bb3-ae77-43fe-afc9-9b020769d401") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 111.76 0) (effects (font (size 1.27 1.27))) (hide yes)))
-	(global_label "ZMON_SCL" (shape bidirectional) (at 156.21 116.84 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0b3733f7-9bba-49db-9022-7813f97dac3f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 156.21 116.84 0) (effects (font (size 1.27 1.27))) (hide yes)))
-	(symbol (lib_id "PixelBlit:0402,27Ω") (at 91.44 135.89 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "1e0621dc-0f05-4150-a2e6-9971a91f55dd") (property "Reference" "R95" (at 91.44 134.62 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "27Ω" (at 91.44 137.16 0) (effects (font (size 0.8 0.8)) (justify left)) (hide yes)) (property "Footprint" "PixelBlit:R_0402" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "LCSC" "C25100" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Stock" "74739" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Price" "0.004USD" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Process" "SMT" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Minimum Qty" "20" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Attrition Qty" "12" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Class" "Preferred Component" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Category" "Resistors,Chip Resistor - Surface Mount" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Part" "0402WGF270JTCE" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Resistance" "27Ω" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Power(Watts)" "62.5mW" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Type" "Thick Film Resistors" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Overload Voltage (Max)" "50V" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Operating Temperature Range" "-55°C~+155°C" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Tolerance" "±1%" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Temperature Coefficient" "±200ppm/°C" (at 91.44 135.89 0) (effects (font (size 1.27 1.27))) (hide yes)) (pin "1" (uuid "9722ad6a-4cc6-4575-bc71-9684660af1b6")) (pin "2" (uuid "f1735e9b-3347-4085-bbb3-11f80023990b")) (instances (project "pixel_blit" (path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d" (reference "R95") (unit 1)))))
-	(symbol (lib_id "PixelBlit:0402,27Ω") (at 91.44 138.43 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "cd89076d-3033-4d6b-8da9-745922a7ce0c") (property "Reference" "R96" (at 91.44 139.7 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "27Ω" (at 91.44 142.24 0) (effects (font (size 0.8 0.8)) (justify left)) (hide yes)) (property "Footprint" "PixelBlit:R_0402" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "LCSC" "C25100" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Stock" "74739" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Price" "0.004USD" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Process" "SMT" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Minimum Qty" "20" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Attrition Qty" "12" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Class" "Preferred Component" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Category" "Resistors,Chip Resistor - Surface Mount" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Part" "0402WGF270JTCE" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Resistance" "27Ω" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Power(Watts)" "62.5mW" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Type" "Thick Film Resistors" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Overload Voltage (Max)" "50V" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Operating Temperature Range" "-55°C~+155°C" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Tolerance" "±1%" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (property "Temperature Coefficient" "±200ppm/°C" (at 91.44 138.43 0) (effects (font (size 1.27 1.27))) (hide yes)) (pin "1" (uuid "027acb7e-1e66-44a4-962a-b722c4088da2")) (pin "2" (uuid "59c53a66-74a8-4d7c-8fdb-8d7a22840715")) (instances (project "pixel_blit" (path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d" (reference "R96") (unit 1)))))
-	(wire (pts (xy 87.63 135.89) (xy 87.63 133.35)) (stroke (width 0) (type default)) (uuid "5a9e0d9f-e0f8-4e35-9bb9-fdb294971a76"))
-	(wire (pts (xy 87.63 133.35) (xy 88.9 133.35)) (stroke (width 0) (type default)) (uuid "c20f7e5b-0311-4e50-8ff6-27efa629ba9e"))
-	(wire (pts (xy 87.63 138.43) (xy 87.63 140.97)) (stroke (width 0) (type default)) (uuid "c50c0d31-9f5f-4af2-b464-8206ed203a44"))
-	(wire (pts (xy 87.63 140.97) (xy 88.9 140.97)) (stroke (width 0) (type default)) (uuid "54d62a64-6c12-4903-870e-d4b5e52f6bb8"))
-	(text "R95/R96 27R: USB series termination required by the RP2350 datasheet" (exclude_from_sim no) (at 71.12 149.86 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1f28cc3a-205f-4ff5-bcae-1642ba3c8f64"))
+	(global_label "ZMON_SDA"
+		(shape bidirectional)
+		(at 156.21 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8bfb6bb3-ae77-43fe-afc9-9b020769d401")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(global_label "ZMON_SCL"
+		(shape bidirectional)
+		(at 156.21 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b3733f7-9bba-49db-9022-7813f97dac3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+	)
+	(global_label "+1V1"
+		(shape output)
+		(at 180.34 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f66ea72-0ca2-53e5-a5f4-8a9e8cd711f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PixelBlit:0402,27Ω")
+		(at 91.44 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1e0621dc-0f05-4150-a2e6-9971a91f55dd")
+		(property "Reference" "R95"
+			(at 91.44 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27Ω"
+			(at 91.44 137.16 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+			(hide yes)
+		)
+		(property "Footprint" "PixelBlit:R_0402"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "LCSC" "C25100"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Stock" "74739"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Price" "0.004USD"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Process" "SMT"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Minimum Qty" "20"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Attrition Qty" "12"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Class" "Preferred Component"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Part" "0402WGF270JTCE"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Resistance" "27Ω"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Type" "Thick Film Resistors"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Overload Voltage (Max)" "50V"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Operating Temperature Range" "-55°C~+155°C"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Tolerance" "±1%"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Temperature Coefficient" "±200ppm/°C"
+			(at 91.44 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(pin "1"
+			(uuid "9722ad6a-4cc6-4575-bc71-9684660af1b6")
+		)
+		(pin "2"
+			(uuid "f1735e9b-3347-4085-bbb3-11f80023990b")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "R95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PixelBlit:0402,27Ω")
+		(at 91.44 138.43 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd89076d-3033-4d6b-8da9-745922a7ce0c")
+		(property "Reference" "R96"
+			(at 91.44 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27Ω"
+			(at 91.44 142.24 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+			(hide yes)
+		)
+		(property "Footprint" "PixelBlit:R_0402"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF270JTCE_C25100.pdf"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±200ppm/°C 27Ω 0402 Chip Resistor - Surface Mount ROHS"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "LCSC" "C25100"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Stock" "74739"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Price" "0.004USD"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Process" "SMT"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Minimum Qty" "20"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Attrition Qty" "12"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Class" "Preferred Component"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Part" "0402WGF270JTCE"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Resistance" "27Ω"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Type" "Thick Film Resistors"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Overload Voltage (Max)" "50V"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Operating Temperature Range" "-55°C~+155°C"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Tolerance" "±1%"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Temperature Coefficient" "±200ppm/°C"
+			(at 91.44 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(pin "1"
+			(uuid "027acb7e-1e66-44a4-962a-b722c4088da2")
+		)
+		(pin "2"
+			(uuid "59c53a66-74a8-4d7c-8fdb-8d7a22840715")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "R96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PixelBlit:GND")
+		(at 176.53 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "025db0ef-5123-5357-86dd-cbf4f269fedf")
+		(property "Reference" "#PWR001"
+			(at 176.53 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 176.53 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8a2dc3f-cec0-5eed-b0f0-b4ec1611b6e4")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "#PWR001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA:LW31135N11E")
+		(at 190.5 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0db49b5-0b57-59f9-94e8-7b24cba0be71")
+		(property "Reference" "U51"
+			(at 186.06 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LW31135N11E"
+			(at 195.58 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:LW31135N11E"
+			(at 190.5 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210916/EE8A48C6079CFE591538A0D38B025F5E.pdf"
+			(at 190.5 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" "LW31135N11E; UDFN-4_L1.0-W1.0-P0.65-TL; Lewa Micro"
+			(at 190.5 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "LCSC" "C47018729"
+			(at 190.5 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Manufacturer" "Lewa Micro"
+			(at 190.5 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Manufacturer Part" "LW31135N11E"
+			(at 190.5 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "3"
+			(uuid "44f1fe87-1c88-55f0-8325-e4fa56307b8a")
+		)
+		(pin "1"
+			(uuid "75617382-7303-5d4c-b5d4-5f639e707dfa")
+		)
+		(pin "5"
+			(uuid "7c4eba30-31ca-5d8d-a875-b906050371a5")
+		)
+		(pin "2"
+			(uuid "e549464a-3765-5d4a-a692-13cf3dc6b665")
+		)
+		(pin "4"
+			(uuid "29455ca8-6c90-5d2a-9253-86d5c6737b69")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "U51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PixelBlit:+3V3")
+		(at 177.8 97.79 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46ea1001-25ad-5ad2-80a7-edaaf874ba81")
+		(property "Reference" "#PWR002"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 177.8 101.346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 177.8 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99ad71b4-44c8-5bd2-a774-d28569d6a791")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "#PWR002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PixelBlit:0402,4.7uF")
+		(at 205.74 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6dac64b-7425-51dd-b00b-4853b92bb2b8")
+		(property "Reference" "C74"
+			(at 207.772 97.392 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 207.772 99.4382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PixelBlit:C_0402"
+			(at 203.962 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A475MP5NRNC_C23733.pdf"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23733"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "4425124"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.008USD"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "CL05A475MP5NRNC"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" "10V"
+			(at 207.772 101.1062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7uF"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "X5R"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dea35d0d-6bd9-517a-9d79-edc3e3635444")
+		)
+		(pin "2"
+			(uuid "54d67378-1ddb-5fec-a9d9-0c19d99b2a06")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "C74")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PixelBlit:+3V3")
+		(at 205.74 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7331c8a0-8361-50a7-a159-7146c900d975")
+		(property "Reference" "#PWR003"
+			(at 205.74 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 205.74 91.694 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 205.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc6eb7eb-534d-5ad6-a819-890423fb5faa")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "#PWR003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PixelBlit:GND")
+		(at 210.82 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3dfaebfe-569f-5177-a64e-cf4af5135865")
+		(property "Reference" "#PWR004"
+			(at 210.82 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 210.82 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 210.82 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32f2d0c9-1c5b-55fc-a271-fff515ec45ab")
+		)
+		(instances
+			(project "pixel_blit"
+				(path "/046bafbc-5afd-4d51-a157-fe6ddaf6697d"
+					(reference "#PWR004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 87.63 135.89) (xy 87.63 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a9e0d9f-e0f8-4e35-9bb9-fdb294971a76")
+	)
+	(wire
+		(pts
+			(xy 87.63 133.35) (xy 88.9 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c20f7e5b-0311-4e50-8ff6-27efa629ba9e")
+	)
+	(wire
+		(pts
+			(xy 87.63 138.43) (xy 87.63 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c50c0d31-9f5f-4af2-b464-8206ed203a44")
+	)
+	(wire
+		(pts
+			(xy 87.63 140.97) (xy 88.9 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54d62a64-6c12-4903-870e-d4b5e52f6bb8")
+	)
+	(wire
+		(pts
+			(xy 212.09 140.97) (xy 209.55 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ace73d02-15cd-5837-8ca6-fef8678402cd")
+	)
+	(wire
+		(pts
+			(xy 180.34 97.79) (xy 177.8 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be8297e8-496b-5dc9-b86e-216a3c5c53b0")
+	)
+	(wire
+		(pts
+			(xy 200.66 95.25) (xy 205.74 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9936eb4-e654-59db-8205-e651c77e4dbe")
+	)
+	(wire
+		(pts
+			(xy 200.66 97.79) (xy 200.66 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b70553fc-b126-55fd-b582-ee6fad9e60e2")
+	)
+	(wire
+		(pts
+			(xy 200.66 100.33) (xy 200.66 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f9dc586-2966-5146-acc3-b315373678fa")
+	)
+	(wire
+		(pts
+			(xy 200.66 102.87) (xy 205.74 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd0b31b-6592-5d3c-af6f-d0fb11c7f393")
+	)
+	(wire
+		(pts
+			(xy 205.74 102.87) (xy 210.82 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec6c032-93de-5634-bdfe-771c50e648a3")
+	)
+	(text "R95/R96 27R: USB series termination required by the RP2350 datasheet"
+		(exclude_from_sim no)
+		(at 71.12 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f28cc3a-205f-4ff5-bcae-1642ba3c8f64")
+	)
+	(text "Core: U51 LW31135N11E, fixed 1.35 V LDO, drives DVDD (net +1V1).\nInternal regulator unused: VREG_FB to GND, VREG_LX n/c (RP2350 DS 6.3.7).\nFirmware: set VREG HIZ after boot; never enter P1.x low-power states."
+		(exclude_from_sim no)
+		(at 218.44 115.57 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8f397fc-5a16-5565-87e9-5cf68e523f78")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

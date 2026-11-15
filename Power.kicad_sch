@@ -33923,7 +33923,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM74700QDBVTQ1"
+		(property "Value" "LM74700QDBVRQ1"
 			(at 334.01 76.835 0)
 			(effects
 				(font
@@ -33941,7 +33941,7 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2653623.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2941042.pdf"
 			(at 334.01 71.12 0)
 			(effects
 				(font
@@ -33950,7 +33950,7 @@
 			)
 			(hide yes)
 		)
-		(property "Description" "LM74700QDBVTQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
+		(property "Description" "LM74700QDBVRQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
 			(at 334.01 71.12 0)
 			(effects
 				(font
@@ -33959,7 +33959,7 @@
 			)
 			(hide yes)
 		)
-		(property "ki_keywords" "C2653623 LM74700QDBVTQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
+		(property "ki_keywords" "C2941042 LM74700QDBVRQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
 			(at 334.01 71.12 0)
 			(effects
 				(font
@@ -33968,7 +33968,7 @@
 			)
 			(hide yes)
 		)
-		(property "LCSC" "C2653623"
+		(property "LCSC" "C2941042"
 			(at 334.01 71.12 0)
 			(effects
 				(font
@@ -33986,7 +33986,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer Part" "LM74700QDBVTQ1"
+		(property "Manufacturer Part" "LM74700QDBVRQ1"
 			(at 334.01 71.12 0)
 			(effects
 				(font
@@ -35206,7 +35206,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM74700QDBVTQ1"
+		(property "Value" "LM74700QDBVRQ1"
 			(at 334.01 120.015 0)
 			(effects
 				(font
@@ -35224,7 +35224,7 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2653623.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2941042.pdf"
 			(at 334.01 114.3 0)
 			(effects
 				(font
@@ -35233,7 +35233,7 @@
 			)
 			(hide yes)
 		)
-		(property "Description" "LM74700QDBVTQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
+		(property "Description" "LM74700QDBVRQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
 			(at 334.01 114.3 0)
 			(effects
 				(font
@@ -35242,7 +35242,7 @@
 			)
 			(hide yes)
 		)
-		(property "ki_keywords" "C2653623 LM74700QDBVTQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
+		(property "ki_keywords" "C2941042 LM74700QDBVRQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
 			(at 334.01 114.3 0)
 			(effects
 				(font
@@ -35251,7 +35251,7 @@
 			)
 			(hide yes)
 		)
-		(property "LCSC" "C2653623"
+		(property "LCSC" "C2941042"
 			(at 334.01 114.3 0)
 			(effects
 				(font
@@ -35269,7 +35269,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer Part" "LM74700QDBVTQ1"
+		(property "Manufacturer Part" "LM74700QDBVRQ1"
 			(at 334.01 114.3 0)
 			(effects
 				(font
@@ -36489,7 +36489,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM74700QDBVTQ1"
+		(property "Value" "LM74700QDBVRQ1"
 			(at 334.01 163.195 0)
 			(effects
 				(font
@@ -36507,7 +36507,7 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2653623.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2941042.pdf"
 			(at 334.01 157.48 0)
 			(effects
 				(font
@@ -36516,7 +36516,7 @@
 			)
 			(hide yes)
 		)
-		(property "Description" "LM74700QDBVTQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
+		(property "Description" "LM74700QDBVRQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
 			(at 334.01 157.48 0)
 			(effects
 				(font
@@ -36525,7 +36525,7 @@
 			)
 			(hide yes)
 		)
-		(property "ki_keywords" "C2653623 LM74700QDBVTQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
+		(property "ki_keywords" "C2941042 LM74700QDBVRQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
 			(at 334.01 157.48 0)
 			(effects
 				(font
@@ -36534,7 +36534,7 @@
 			)
 			(hide yes)
 		)
-		(property "LCSC" "C2653623"
+		(property "LCSC" "C2941042"
 			(at 334.01 157.48 0)
 			(effects
 				(font
@@ -36552,7 +36552,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer Part" "LM74700QDBVTQ1"
+		(property "Manufacturer Part" "LM74700QDBVRQ1"
 			(at 334.01 157.48 0)
 			(effects
 				(font
@@ -37772,7 +37772,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM74700QDBVTQ1"
+		(property "Value" "LM74700QDBVRQ1"
 			(at 334.01 206.375 0)
 			(effects
 				(font
@@ -37790,7 +37790,7 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2653623.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2941042.pdf"
 			(at 334.01 200.66 0)
 			(effects
 				(font
@@ -37799,7 +37799,7 @@
 			)
 			(hide yes)
 		)
-		(property "Description" "LM74700QDBVTQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
+		(property "Description" "LM74700QDBVRQ1; SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL; TI"
 			(at 334.01 200.66 0)
 			(effects
 				(font
@@ -37808,7 +37808,7 @@
 			)
 			(hide yes)
 		)
-		(property "ki_keywords" "C2653623 LM74700QDBVTQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
+		(property "ki_keywords" "C2941042 LM74700QDBVRQ1 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TL TI"
 			(at 334.01 200.66 0)
 			(effects
 				(font
@@ -37817,7 +37817,7 @@
 			)
 			(hide yes)
 		)
-		(property "LCSC" "C2653623"
+		(property "LCSC" "C2941042"
 			(at 334.01 200.66 0)
 			(effects
 				(font
@@ -37835,7 +37835,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer Part" "LM74700QDBVTQ1"
+		(property "Manufacturer Part" "LM74700QDBVRQ1"
 			(at 334.01 200.66 0)
 			(effects
 				(font

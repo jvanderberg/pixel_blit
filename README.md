@@ -69,7 +69,7 @@ Zone inputs 1-4 (5-24 V each)
   → SS34 diodes (OR of all four zones) → VIN_SYS
        → TPS552872 buck-boost (4.5-28 V in) → 5.2 V → B5819W → +5 V (level shifters)
        → TPS62A02A buck → 3.3 V (MCU, flash, PSRAM, Wi-Fi, SD)
-       → RP2350B internal regulator → 1.1 V core
+       → LW31135N11E LDO (U51) → 1.35 V core (RP2350B internal regulator unused)
 ```
 
 The logic supply runs from whichever zones are powered, so any one input is
@@ -121,9 +121,9 @@ zone 3 S16-S23, zone 4 S24-S31.
 | Type | Count | Notes |
 |------|-------|-------|
 | Resistors | 87 | 47 Ω series resistors, USB termination, regulator feedback, LED resistors, zone shunts and sense resistors |
-| Capacitors | 67 | Decoupling, regulator input and output, ideal-diode charge pumps |
+| Capacitors | 68 | Decoupling, regulator input and output, ideal-diode charge pumps |
 | Fuses | 37 | 32 port PTCs, 1 expansion-header PTC, 4 blade fuse holders |
-| ICs and modules | 18 | MCU, flash, PSRAM, RM2, 4 level shifters, 2 regulators, 4 ideal-diode controllers, 4 INA226 zone monitors |
+| ICs and modules | 19 | MCU, flash, PSRAM, RM2, 4 level shifters, 3 regulators (incl. the 1.35 V core LDO), 4 ideal-diode controllers, 4 INA226 zone monitors |
 | MOSFETs | 4 | BSC014N06NS, one per zone input (ideal diode) |
 | Diodes and LEDs | 52 | 32 data-line TVS, zone TVS, OR diodes, IR clamp, USB protection, status and fuse LEDs |
 | Terminal blocks | 36 | 32 LED outputs, 4 zone inputs |

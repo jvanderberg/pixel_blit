@@ -1,0 +1,233 @@
+(footprint "LW31135N11E"
+	(version 20241229)
+	(generator "JLCImport")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "LW31135N11E; UDFN-4_L1.0-W1.0-P0.65-TL; Lewa Micro")
+	(tags "C47018729 LW31135N11E Lewa Micro UDFN-4_L1.0-W1.0-P0.65-TL")
+	(property "Reference" "REF**"
+		(at 0 -1.505727 0)
+		(layer "F.SilkS")
+		(uuid "86fe0fe1-0607-4d36-ab6e-55843ee15137")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0 1.505574 0)
+		(layer "F.Fab")
+		(uuid "18a3d860-c982-484f-906a-4d3a0978dd7f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210916/EE8A48C6079CFE591538A0D38B025F5E.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a11dea3c-a035-4661-b56e-2a8e2614d0e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "LW31135N11E; UDFN-4_L1.0-W1.0-P0.65-TL; Lewa Micro"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d3855d76-3067-4700-8357-00de4240d2b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C47018729"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "952b4b48-0ae8-42fc-b283-43281e56470a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.508 -0.021387)
+		(end -0.508 0.02032)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a561fccd-2705-411b-bfdb-362644d1c113")
+	)
+	(fp_line
+		(start 0.508 -0.02032)
+		(end 0.508 0.021336)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf497148-4462-480f-81f9-d199ce3d349f")
+	)
+	(fp_line
+		(start 0.074 -0.5)
+		(end -0.074 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1958750-7b9c-4069-b186-fbecfb7e007d")
+	)
+	(fp_line
+		(start 0.073812 0.5)
+		(end -0.074 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8abf3f08-9c13-462d-81f1-3dc66d9ca435")
+	)
+	(fp_circle
+		(center -0.508 -0.381)
+		(end -0.458 -0.381)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "178d09cc-9dcc-4e87-8017-2b597d674a78")
+	)
+	(fp_circle
+		(center -0.74 -0.64)
+		(end -0.67 -0.64)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "2b6b2a65-6882-43be-989f-fbc74974546f")
+	)
+	(fp_rect
+		(start -1.06 -0.96)
+		(end 0.76 0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8a3828c8-f7c9-5136-a6b3-9f172e0ac22f")
+	)
+	(pad "2" smd custom
+		(at -0.421 0.324282)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.195 0.15019) (xy -0.164871 0.15019) (xy -0.164871 -0.14986) (xy 0.01524 -0.14986) (xy 0.195 0.030175)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "41c02541-bcc1-4ea7-9558-52f82c09b3a5")
+	)
+	(pad "1" smd custom
+		(at -0.421 -0.325704)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.195174 -0.14986) (xy -0.164821 -0.14986) (xy -0.164821 0.150165) (xy 0.01524 0.150165) (xy 0.195174 -0.029845)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "55d7db17-12e7-4f35-ae62-65f2d4478a39")
+	)
+	(pad "4" smd custom
+		(at 0.421 -0.324688)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.195 -0.14986) (xy 0.165 -0.14986) (xy 0.165 0.150139) (xy -0.015 0.150139) (xy -0.195 -0.02987)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "476e4e98-acd4-40ec-8b8b-eaa495e27ff6")
+	)
+	(pad "3" smd custom
+		(at 0.421 0.325552)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.195 0.15) (xy 0.165 0.15) (xy 0.165 -0.15) (xy -0.015 -0.15) (xy -0.195 0.03)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "563a2e6c-67bc-46ea-a18d-4d6dda6d59a5")
+	)
+	(pad "5" smd rect
+		(at 0.002 -0.000584 315)
+		(size 0.48 0.48)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bd2212e1-e22f-4d92-b43b-833688c493bf")
+	)
+	(model "${KIPRJMOD}/3dmodels/LW31135N11E.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

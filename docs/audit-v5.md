@@ -104,7 +104,7 @@ run beside VZ3 along y 56.17, is gone.
 - **Fix:** put R1 next to U2 or U1, so that only the button side of R1 runs to SW1. Better, move SW1 near the flash. Keep the line away from VZ3.
 
 ### 6. ~~The zone TVSs can't act as a crowbar~~ (done)
-**Done:** each zone input now has an ideal diode after its fuse: an LM74700QDBVTQ1
+**Done:** each zone input now has an ideal diode after its fuse: an LM74700QDBVRQ1 (C2941042; was the QDBVTQ1, out of stock in Nov 2026)
 (U11-U14) driving an Infineon BSC014N06NS (Q1-Q4, C113391; 60 V, 1.45 mOhm, about 0.6 W at 20 A),
 with 100 nF for VCAP, input and output. A reversed supply is blocked instead of
 relying on the TVS to blow the fuse. The fused node is the new net Zn_F;

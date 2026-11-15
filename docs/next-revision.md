@@ -508,11 +508,11 @@ rework" below); this section describes the board as it is now.
   |---|---|---|
   | RM2, transmit (datasheet: 271 mA at MCS7, 16 dBm) | 300 mA | 50–100 mA |
   | SD card, write | 200 mA | 50 mA |
-  | RP2350 (core regulator, IO, USB PHY) | 100 mA | 50 mA |
+  | RP2350 (core via U51 LDO, 1:1 from 3.3 V; IO, USB PHY) | 150 mA | 70 mA |
   | PSRAM + flash | 65 mA | 20 mA |
   | Level shifters (A side), IR, LEDs, pull-ups | 30 mA | 15 mA |
   | J38 3.3 V pin (external) | 50 mA | 0 |
-  | **Total** | **≈ 750 mA** | **≈ 250 mA** |
+  | **Total** | **≈ 800 mA** | **≈ 270 mA** |
 
   So: at least 1 A continuous. A 2 A part gives headroom and runs cool.
 - **Noise:** forced PWM at a fixed frequency, not power-save mode at light
@@ -698,8 +698,57 @@ one blocker, eight major and twelve minor issues. What was done:
 - **SW3 (minor 7):** LCSC field C92589 added, so JLC places it.
 - **Shunt land pattern (minor 8):** now the Vishay pattern.
 - **README counts (minor 9):** updated.
-- **Not done:** see "Open questions" (L1 sourcing, and three items with no
-  room at the RP2350).
+- **Not done:** see "Open questions" (three items with no room at the
+  RP2350). L1 sourcing is solved by the core LDO below.
+
+## Core supply: external 1.35 V LDO (November 2026)
+
+The RP2350's switching core regulator needed L1, the Abracon
+AOTA-B201610S3R3-101-T (C42411119). It was down to 16 in stock at LCSC
+(global warehouse, 2026-11-14), and the datasheet's polarity-marked part has
+no safe generic substitute. The core now runs from an external LDO, as on
+Pico Computer 3 V3.3.
+
+- **U51: Lewa LW31135N11E** (C47018729, 11,215 in stock, global,
+  2026-11-14). Fixed 1.35 V, 500 mA, 1 × 1 mm DFN-4 with a ground pad.
+  +3V3 in, EN tied to +3V3, output on the `+1V1` net. The net keeps its name
+  but now carries 1.35 V. C74 (4.7 µF 0402, C23733) sits at the input and
+  C15 (4.7 µF) at the output; the datasheet asks for 1 µF on each.
+- **RP2350 wiring, datasheet 6.3.7 (external core supply):** VREG_FB to GND,
+  VREG_LX not connected. VREG_VIN and VREG_AVDD stay on 3.3 V, because they
+  power the power-on reset and brown-out detector.
+- **1.35 V is above the RP2350's DVDD limits:** recommended 1.05–1.16 V,
+  absolute maximum 1.21 V. It was chosen on purpose for overclocking
+  headroom, following Pico Computer 3 (a 1.3 V TLV70313 in V3.0–3.2, this
+  part in V3.3). Single-board measurements posted by the community: about
+  280–312 MHz at 1.1 V and 380–420 MHz at 1.3–1.35 V. Nobody has published
+  lifetime data at this voltage.
+- **Heat:** the LDO drops 1.95 V. At 50–100 mA of core current that is
+  0.1–0.2 W. The datasheet's 380 °C/W (minimal pads) gives a 40–75 °C rise,
+  less in the ground pour it sits in.
+- **Firmware:** the internal regulator starts in switching mode with nothing
+  on VREG_LX and draws about 400 µA. Unlock it and set HIZ in the VREG
+  register after boot. `vreg_set_voltage` no longer changes anything. Never
+  enter the P1.x low-power states: the regulator's low-power mode is wired
+  straight to DVDD.
+- **Board:** U51 sits where L1 was.
+  - VOUT feeds the existing +1V1 pour at C15.
+  - VIN and EN take +3V3 from a via on the In2 3.3 V trunk.
+  - GND and the exposed pad sit in the extended GND_POUR_REG, which reaches
+    the three GND vias at y 67.65.
+  - The old VREG_FB via at (75.6, 70.35) is now a GND via to In1.
+  - The VREG_LX pour and track are gone.
+  - /PSRAM_CS runs on B.Cu under U51, so no via was added there.
+
+## Ideal-diode controller ordering code (November 2026)
+
+U11–U14 changed from LM74700QDBVTQ1 (C2653623) to LM74700QDBVRQ1
+(C2941042). The TQ1 had 0 in the LCSC global warehouse on 2026-11-14
+(2,500 in the China warehouse, which JLCPCB's global assembly does not use).
+The RQ1 had 13,870. Both are the same TI die in the same DBV SOT-23-6 package
+with the same pinout; only the reel differs (250 vs 3,000 pieces). Only the
+ordering fields changed. The library symbol and footprint keep the
+`LM74700QDBVTQ1` name, and the footprint is identical.
 
 ## GPIO map
 
@@ -833,12 +882,12 @@ Related firmware work that does not depend on this board:
 
 ## Open questions
 
-- **L1 sourcing (blocker):** the RP2350's core-regulator inductor
-  (Abracon AOTA-B201610S3R3-101-T, C42411119) had 3 in stock at LCSC in
-  October 2026. RP2350 datasheet 6.3.8.2 asks for this polarity-marked part
-  (or an equivalent shielded, polarity-marked 3.3 µH, ≤ 250 mΩ, I_sat ≥ 1.5 A),
-  so a generic substitute is not safe. Pre-order or consign it, or find a
-  second source, before ordering boards.
+- **L1 sourcing (resolved November 2026):** the RP2350's core-regulator
+  inductor (Abracon AOTA-B201610S3R3-101-T) was too scarce, and the datasheet
+  allows no generic substitute. L1 is removed and the core runs from the
+  U51 1.35 V LDO; see "Core supply: external 1.35 V LDO". Still open: the
+  firmware HIZ setting, and bench checks of DVDD and U51's temperature at
+  the target clock.
 - **Not done from the review (no room):** 33 Ω on SD_SCK / SD_MOSI at the
   RP2350 (firmware uses slow slew instead), a 100 nF on RUN and R18 next to
   the RP2350, and a series resistor on BTN_USER. The RP2350's QFN escape is
