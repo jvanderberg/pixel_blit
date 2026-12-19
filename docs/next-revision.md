@@ -1,5 +1,7 @@
 # Next revision: Wi-Fi in place of LVDS
 
+For v5.0 build decisions and release holds see [production checks](production-v5.md).
+
 Plan for the board revision after the second production run (commit 0d7833f),
 written October 2026. Nothing here is in the KiCad files yet.
 
@@ -93,7 +95,7 @@ especially two claiming ID 0.
   | 34 | HS_DATA1 | WL_DATA (`_DATA_OUT`, `_DATA_IN`, `_HOST_WAKE`) | 5 direct, 6 via R60 470R, 10 via R61 10k |
   | 35 | HS_DATA0 | WL_CLK (`_CLOCK`) | 3 |
 
-  GPIO 44 (was DATA_IN_EN) is unconnected until the button lands on it.
+  GPIO 44 is zone SDA. SW3 uses GPIO 40.
   VIN and VDDIO are on +3V3, with C42 (10 uF) and C43/C44 (100 nF).
 - Placement: antenna end flush with the left edge, module centred at y = 110
   so the space under the flash (U2) stays free for the PSRAM. The footprint
@@ -425,14 +427,14 @@ rework" below); this section describes the board as it is now.
   0.8 W. INA226 resolution with 2 mΩ: 2.5 µV shunt LSB = 1.25 mA, full scale
   ±81.92 mV = ±41 A. Bus LSB 1.25 mV.
 - **Where the shunt sits:** after the ideal diode. `Zn_D` (ideal-diode
-  output) is the FET drain, the LM74700 cathode, its 100 nF and the zone TVS;
+  output) is the FET drain, the LM74700 cathode, its 1 µF and the zone TVS;
   the shunt joins `Zn_D` to `VZn`, which feeds the ports **and the OR diode
   (D4 to D7) to `VIN_SYS`**. The OR diodes went back to `VZn` in the rework:
   keeping them on `Zn_D` needed long OR links on In1 that cut the GND plane
   across the zone return path. So each shunt also carries its zone's share
   of the logic supply (up to about 0.5 A at 12 V, shared between zones by
-  whichever is highest). The firmware zeroes it with an all-black frame,
-  together with the pixels' idle current.
+  whichever is highest). Include logic and idle draw in raw zone limits. Use a black frame
+  only to estimate incremental pixel load.
 - **Input protection:** 10 Ω in series with IN+ and IN- and 1k with VBUS.
   Checked against SBOS547C: IN+, IN- and VBUS absolute maximum −0.3 to 40 V,
   5 mA into any pin; VBUS input impedance 830 kΩ (the 1k costs 0.12 % gain).
@@ -470,7 +472,7 @@ rework" below); this section describes the board as it is now.
   - Zone 1: shunt south of the drain, INA226 (U15) below terminal J1, east of
     D4.
   - Zone 2: shunt south of the drain, INA226 (U16) in the gap between J2 and
-    J1; OR diode D5 west of the `VZ2` patch; C58 (now 0402) beside U12.
+    J1; OR diode D5 west of the `VZ2` patch; C58 (50 V 0603) beside U12.
   - Zone 3: unchanged positions; one 3 mm In1 hop carries the `VZ3` sense
     line to R90/R91.
   - Zone 4: **shunt north of the drain**, so `VZ4` drops straight into its
@@ -480,9 +482,9 @@ rework" below); this section describes the board as it is now.
     the island's west part with two vias to `VZ4`, so the old `VIN_SYS` run
     across the top is gone; U14 and its caps sit above the F4 holder; the
     INA226 (U18) sits above terminal J4, clear of mounting hole H2.
-- **Kelvin sense:** F.Cu only, from the shunt pad ends (zone 3: one short
-  In1 hop). Expected accuracy: a few percent of fixed gain error per zone;
-  calibrate each zone once against a known load.
+- **Kelvin sense** runs from the shunt ends on F.Cu. Zone 3 uses an In1
+  hop with both vias isolated from the B.Cu VZ3 pour. Calibrate all four
+  against known loads and check drift at operating temperature.
 
 ### Change: 3.3V regulator
 
@@ -586,8 +588,7 @@ No JLC basic-library buck exists, so any choice pays the extended-part fee.
   uses the access-point page on a phone. This frees GPIO 40, 41, 43, 45, 46
   and 47.
 - **Done**: J39, its six signal traces and its +3V3 feed from J38 are off the
-  board. GPIO 40, 41, 43, 45 and 46 are no-connects in the schematic until the
-  status LED, button and spares are placed.
+  board. SW3 uses GPIO 40, the LED uses 41, 43 and 45, and SCL uses 46.
 
 ### Add: PSRAM
 
@@ -650,15 +651,11 @@ was (about 63 mm, mostly on B.Cu along y = 66.8). The LED sits where the
 routes come out of their diagonal, Play at the old header row, and Boot
 moved right to (141, 66) to clear TRA.
 
-- **Status LED:** a plain common-anode or common-cathode RGB LED on **GPIO 40,
-  41 and 43** with a resistor each, driven by PWM. No level shifting, unlike an
-  addressable LED. Setup mode: blinking blue. Connected: green. Playing: slow
-  pulse. SD card or config error: red.
-- **Button:** on **GPIO 44**. Press: play or next show. Hold at power-up: clear
-  Wi-Fi settings and start the setup access point.
-- **Spare:** none left: GPIO 44 and 46 are the zone monitors' I²C bus (see
-  "Add: zone current and voltage monitoring"). GPIO 46 had the display's I2C data
-  route; GPIO 44 (pad 55) would need an escape via in the pocket under IR_IN.
+- The common-cathode status LED uses GPIO 43, 45 and 41 for red, green
+  and blue respectively. Use PWM for setup, connection and playback states.
+- SW3 on GPIO 40 uses an internal pull-up. Press to play or skip. Hold at
+  power-up to clear Wi-Fi settings and start the setup access point.
+- GPIO 44 and 46 serve the zone monitor bus. No spare GPIO remains.
 
 ### Review rework (October 2026)
 
@@ -683,9 +680,8 @@ one blocker, eight major and twelve minor issues. What was done:
   gives U3 about 4.3 V, against the 3.86 V turn-on.
 - **USB series termination (M5):** R95 / R96, 27 Ω 0402 (C25100) in USB_D-
   and USB_D+ next to the RP2350, as its datasheet (1.2.2) requires.
-- **Port rating (M6, minor 11):** ports are rated 2 A continuous and zones
-  16 A continuous (the PTC hold derates to 2.28 A at 50 °C; the ATO fuse and
-  XF-507P holder run at 80 %). Firmware limits enforce it.
+- The provisional ceilings are 2 A per port and 16 A per input including
+  logic. Derate for local temperatures and qualify before continuous use.
 - **J38 (M7):** now a 1x5 header, VIN / GND / 5V / GND / 3V3 (JXTCONN
   PH2.54-1X5P-H25, C42431835), so every rail has GND beside it and VIN
   cannot be bridged onto 5 V or 3.3 V by a slipped jumper. VIN goes through
@@ -753,15 +749,13 @@ ordering fields changed. The library symbol and footprint keep the
 ## Data-line resistors: 47 Ω → 150 Ω (November 2026)
 
 The 32 data resistors are now 150 Ω, 0402, UNI-ROYAL 0402WGF1500TCE (C25082,
-extended, like the 47 Ω it replaces). Only the fields changed. The goal is
-that a chewed or miswired cable does no damage that needs rework.
+extended, like the 47 Ω it replaces). A sustained fault can still damage
+the resistor or driver. With an estimated 22 Ω driver, 5 V across the path
+gives 29 mA and 127 mW in the 62.5 mW resistor. A line tied to +5 V while
+driven low can see this continuously at idle. A grounded line reaches nominal
+power near 49% high duty before temperature derating. Multiple faults also
+share the driver's supply and ground pin limits.
 
-- **Data shorted to GND:** each high bit drives 5 V / (150 + ~22 Ω driver)
-  ≈ 29 mA. That's within the SN74LVC8T245's 50 mA per output (and its
-  100 mA per chip). The resistor dissipates ~0.06 W while animating, about its
-  1/16 W rating. With 47 Ω it was 72 mA and ~0.12 W.
-- **Data shorted to the supply on a 5 V zone:** the SMF5.0A stays off (5 V
-  working voltage) and the output fights 5 V through 150 Ω, the same 29 mA.
 - **Not covered: data shorted to a 12 or 24 V zone supply.** The TVS sits on
   the terminal side of the resistor and takes the fault current directly
   until it fails, usually shorted, which leaves that port's data dead. A
@@ -862,10 +856,11 @@ supplies, and again after moving anything.
   fuse, ideal diode), then drops sharply when the supply hits its current
   limit or folds back. Cap the zone below that point, so the supply's rating
   never has to be entered.
-- **Hard limits during every ramp:** stop at 2 A per port (the PTC hold
-  current derated to a 50 °C enclosure) or 16 A per zone (continuous
-  rating), whichever comes first. Ramps never jump to full white,
-  so calibration cannot blow a fuse or trip a PTC.
+- Stop each ramp below the lowest qualified port, zone or supply limit.
+  Use the sign-corrected total shunt current including logic and idle draw
+  for protection. Apply a measurement margin and use conservative per-port
+  estimates since each sensor sees eight ports. Ramp slowly and abort on a
+  stale reading, unexpected current, droop or excessive temperature.
 - **Source resistance:** sag between idle and a known load gives each
   zone's source resistance. Keep the history: if it rises, a connection is
   going bad.
@@ -874,7 +869,7 @@ supplies, and again after moving anything.
 
 - **Brightness limiter, measured:** predict each port's current from the
   frame data using its calibrated model, and scale a port down when it would
-  pass its ceiling (and the 2 A derated PTC hold). Scale the zone down when its
+  pass its ceiling (and the thermally qualified port limit). Scale the zone down when its
   predicted total would pass the zone ceiling. Correct the model from the
   measured zone current, so the limiter does not rely on estimates alone.
 - **Faults:** measured current well above prediction means a short or a
@@ -891,9 +886,8 @@ supplies, and again after moving anything.
   fault detection, not a precise watt meter.
 - **Reading the INA226s:** 100 kHz bus. Zones 1 and 2 have swapped inputs
   (see the hardware section): negate their shunt and current readings and
-  subtract I x 2 mΩ from their VBUS. Zero every zone's offset with an
-  all-black frame, which also removes the logic supply's share now that the
-  OR diodes are after the shunts.
+  subtract I x 2 mΩ from their VBUS. Keep sign-corrected current for limits.
+  Subtract black-frame draw only when estimating changes in pixel load.
 - **SD card pins:** set GPIO 36 to 39 to slow slew and 4 mA drive; there is
   no room for series resistors at the RP2350, and the review flagged their
   edges where the SD lanes lose their In2 reference under the Wi-Fi lanes.
@@ -902,7 +896,7 @@ Related firmware work that does not depend on this board:
 
 - Per-port brightness limiter from frame data alone, before the zone monitors
   exist: estimate each string's current and scale that string down before it
-  reaches the PTC's derated 2 A hold current.
+  reaches the lower of 2 A and the thermally qualified limit.
 - Faster SD reads: higher SPI clock and multi-sector reads.
 - Compressed FSEQ (zlib, small blocks) once shows get large.
 
@@ -913,10 +907,9 @@ Related firmware work that does not depend on this board:
   board. Hard ceiling.
 - RAM: double-buffered bit-planes cost 192 bytes per pixel row across all
   32 strings. About 1,000 rows fit easily in 520 KB.
-- Power from the board: 2 A per port continuous (the 3 A PTC hold derates
-  to 2.28 A at 50 °C), 16 A per zone (the fuse runs at 80 %), 64 A total. At 1,000 pixels per port that is 0.03 W per pixel on average, about
-  5 to 10% of full white, so it needs the brightness limiter and careful show
-  design.
+- Treat 2 A per port, 16 A per input and 64 A aggregate as test ceilings.
+  Deduct logic draw from the pixel budget. Use a brightness limiter and
+  qualify simultaneous operation in the final enclosure.
 - Voltage drop at about 2 inches per pixel: a 1,000-pixel string at 2.5 A drops
   2.7 to 6.7V from one end (18 to 22 AWG). One injection point mid-string,
   still fed from the board, keeps it under about 2V.
@@ -936,7 +929,6 @@ Related firmware work that does not depend on this board:
 
 - ~~Confirm XIP_CS1 is available on GPIO 47 of the RP2350B.~~ Confirmed in
   Pico SDK `io_bank0.h`: GPIO47 function 9 is `XIP_SS_N_1`.
-- Inner copper weight: the stackup says 1 oz, but JLC's 4-layer default is
-  0.5 oz on inner layers. Confirm what is ordered.
+- Verify the fabricator's 17.5 µm inner copper and dielectric stack before ordering.
 - README.md still lists a DIP switch, LVDS and the display. Update it when this revision
   lands.

@@ -305,4 +305,15 @@
 		(uuid "f1b1d0da-197f-4715-ad4f-e9231e41ae87")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/JLCImport.3dshapes/TPS552872QWRYQRQ1.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

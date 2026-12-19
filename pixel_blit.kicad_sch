@@ -262,7 +262,7 @@
 						(size 1.27 1.27)
 					) hide)
 			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210916/EE8A48C6079CFE591538A0D38B025F5E.pdf"
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/664447dab79f2eafc62cdae6532a6af9.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -20141,9 +20141,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5cd746a-a183-4bb7-a52c-505b36909e37")
@@ -20225,9 +20225,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "ae93aba3-8faf-442a-8a07-105c1d5c77a4")
 		(property "Reference" "TP1"
@@ -24665,7 +24665,7 @@
 					(size 1.27 1.27)
 				) hide)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210916/EE8A48C6079CFE591538A0D38B025F5E.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/664447dab79f2eafc62cdae6532a6af9.pdf"
 			(at 190.5 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)

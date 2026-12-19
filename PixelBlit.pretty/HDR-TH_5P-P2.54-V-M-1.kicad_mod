@@ -177,15 +177,15 @@
 		(uuid "af71453c-f30d-4ac3-848e-969451c6503f")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/HDR-TH_5P-P2.54-V-M-1.wrl"
+	(model "${KIPRJMOD}/3dmodels/PH2_54-1X5P-H25.wrl"
 		(offset
-			(xyz 4 -0 0)
+			(xyz 5.08 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -0)
+			(xyz 0 0 0)
 		)
 	)
 )

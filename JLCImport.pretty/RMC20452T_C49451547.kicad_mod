@@ -323,4 +323,15 @@
 		)
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/JLCImport.3dshapes/RMC20452T_C49451547.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
